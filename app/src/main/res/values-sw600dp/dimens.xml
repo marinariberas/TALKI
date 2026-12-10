@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="alto_tarjeta">200dp</dimen>
+    <dimen name="tam_imagen">110dp</dimen>
+    <dimen name="texto_tarjeta">24sp</dimen>
+</resources>

@@ -1,0 +1,367 @@
+<resources>
+    <string name="app_name">TALKI</string>
+
+    <!-- Category names -->
+    <string name="cat_favoritos">Favorites</string>
+    <string name="cat_frases">Phrases</string>
+    <string name="cat_personas">People</string>
+    <string name="cat_acciones">Actions</string>
+    <string name="cat_comunicacion">Communication</string>
+    <string name="cat_palabras">Words</string>
+    <string name="cat_alimentos">Food</string>
+    <string name="cat_emociones">Feelings</string>
+    <string name="cat_salud">Health</string>
+    <string name="cat_saludos">Greetings</string>
+    <string name="cat_lugares">Places</string>
+    <string name="cat_transporte">Transport</string>
+    <string name="cat_objetos">Objects</string>
+    <string name="cat_otros">Other</string>
+
+    <!-- Common -->
+    <string name="volver">← Back</string>
+    <string name="cancelar">Cancel</string>
+    <string name="entrar">Enter</string>
+    <string name="borrar">Delete</string>
+    <string name="hablar">Speak</string>
+    <string name="guardar">Save</string>
+    <string name="empezar">Start</string>
+    <string name="cerrar">Close</string>
+    <string name="err_sin_espacio">It could not be saved. Check that the phone has free space.</string>
+
+    <!-- Main screen -->
+    <string name="buscar_hint">🔍 Search pictogram...</string>
+    <string name="buscar_hint_corto">🔍 Search...</string>
+    <string name="sin_resultados">No pictograms with that name</string>
+    <string name="modo_cuidador">⚙ Caregiver mode</string>
+    <string name="pin_titulo">Caregiver mode</string>
+    <string name="pin_mensaje">Enter the PIN</string>
+    <string name="pin_hint">PIN</string>
+
+    <!-- Phrase bar and voice -->
+    <string name="frase_ayuda">Tap the pictograms...</string>
+    <string name="voz_preparando">The voice is getting ready. Try again in a moment.</string>
+    <string name="voz_no_idioma">This phone has no voice for this language. You can install one in Settings → System → Languages → Text-to-speech.</string>
+    <string name="voz_error">The voice could not be played.</string>
+    <string name="grabacion_error">A voice recording could not be played.</string>
+
+    <!-- Pictograms screen -->
+    <string name="sin_favoritos">You have no favorites yet.\nPress and hold a pictogram to add it ★</string>
+    <string name="favorito_anadido">★ %1$s added to favorites</string>
+    <string name="favorito_quitado">%1$s removed from favorites</string>
+
+    <!-- Saved phrases -->
+    <string name="guardar_frase">➕ Save phrase</string>
+    <string name="sin_frases">There are no saved phrases yet.\nBuild a phrase with the pictograms, come here and press “Save phrase”.</string>
+    <string name="frase_primero">First build a phrase with the pictograms</string>
+    <string name="frase_guardada">Phrase saved</string>
+    <string name="frase_repetida">That phrase is already saved</string>
+    <string name="frase_llena">There are already %1$d phrases. Delete one to save another</string>
+    <string name="frase_error">The phrase could not be saved</string>
+    <string name="frase_borrar_titulo">Delete phrase</string>
+    <string name="frase_borrar_mensaje">Delete \"%1$s\"?</string>
+    <string name="frase_borrada">Phrase deleted</string>
+
+    <!-- Caregiver mode -->
+    <string name="cuidador_nuevo_pictograma">➕ Add own pictogram</string>
+    <string name="cuidador_grabar_seguidas">🎙 Record several voices</string>
+    <string name="cuidador_mostrar_todos">Show all</string>
+    <string name="cuidador_ajustes_voz">🔊 Voice settings</string>
+    <string name="cuidador_accesibilidad">♿ Accessibility</string>
+    <string name="cuidador_cambiar_pin">Change PIN</string>
+    <string name="cuidador_acerca_de">ℹ About and credits</string>
+    <string name="cuidador_guia">📖 View the welcome guide</string>
+    <string name="cuidador_pantalla_encendida">Keep the screen on while using the app</string>
+    <string name="cuidador_ayuda_lista">Pictograms: untick to hide · 🎤 record its voice · press and hold your own to delete it.</string>
+    <string name="cuidador_todos_visibles">All pictograms visible</string>
+    <string name="cuidador_borrar_titulo">Delete pictogram</string>
+    <string name="cuidador_borrar_mensaje">Delete \"%1$s\"? Its photo and recorded voice will also be deleted.</string>
+    <string name="cuidador_borrado">Pictogram deleted</string>
+    <string name="pin_cambiar_titulo">Change PIN</string>
+    <string name="pin_nuevo_hint">New PIN (4 digits)</string>
+    <string name="pin_cambiado">PIN changed</string>
+    <string name="pin_4_numeros">The PIN must have 4 digits</string>
+    <string name="mostrar">Show</string>
+    <string name="categoria_propio">%1$s · own</string>
+    <string name="voz_cambiar_desc">Change the recorded voice of %1$s</string>
+    <string name="voz_grabar_desc">Record voice for %1$s</string>
+
+    <!-- Voice settings -->
+    <string name="velocidad_titulo">Speed</string>
+    <string name="velocidad_valor">Speed: ×%1$s</string>
+    <string name="tono_titulo">Pitch</string>
+    <string name="tono_valor">Pitch: ×%1$s</string>
+    <string name="voz_predeterminada">Voice: default</string>
+    <string name="voz_actual">Voice: %1$s</string>
+    <string name="voz_elegir">Choose voice</string>
+    <string name="voz_probar">▶ Test voice</string>
+    <string name="voz_restablecer">Reset values</string>
+    <string name="voz_restablecida">Voice reset</string>
+    <string name="voz_ayuda">Available voices depend on your phone. You can install more in Settings → System → Languages → Text-to-speech.</string>
+    <string name="voz_etiqueta">Voice %1$d (%2$s)</string>
+    <string name="voz_sin_otras">There are no other voices for this language on this phone</string>
+    <string name="voz_no_lista">The voice is not ready yet</string>
+    <string name="voz_frase_prueba">Hello, this is how my voice sounds</string>
+
+    <!-- Accessibility -->
+    <string name="acceso_pausa_titulo">Pause between taps</string>
+    <string name="acceso_pausa_desactivada">Pause between taps: off</string>
+    <string name="acceso_pausa_valor">Pause between taps: %1$s s</string>
+    <string name="acceso_pausa_ayuda">If you tap again before this time has passed, that tap is ignored. It helps people with tremor or who tap twice by accident. At 0 it is off.</string>
+    <string name="acceso_vibrar">Vibrate when tapping a pictogram</string>
+    <string name="acceso_vibrar_ayuda">Vibration depends on your phone having touch vibration enabled (Settings → Sound and vibration).</string>
+    <string name="acceso_probar_titulo">Try it</string>
+    <string name="acceso_probar_boton">Tap here to try</string>
+    <string name="acceso_contador">Accepted taps: %1$d</string>
+
+    <!-- Add own pictogram -->
+    <string name="nuevo_vista_previa">Image preview</string>
+    <string name="nuevo_hacer_foto">📷 Take photo</string>
+    <string name="nuevo_elegir_galeria">🖼 Choose from gallery</string>
+    <string name="nuevo_dibujar">✏ Draw</string>
+    <string name="nuevo_nombre_hint">Name (what the voice will say)</string>
+    <string name="nuevo_categoria">Category</string>
+    <string name="nuevo_aviso_foto">The photo is saved only on this phone. If a person appears in it, you need their permission (or their parent or guardian’s if they are a minor).</string>
+    <string name="nuevo_autorizo">I have permission to use this photo</string>
+    <string name="nuevo_guardar">Save pictogram</string>
+    <string name="nuevo_err_abrir_foto">The photo could not be opened. Try another one.</string>
+    <string name="nuevo_err_abrir_dibujo">The drawing could not be opened</string>
+    <string name="nuevo_err_camara">The camera cannot be opened on this phone. Use “Choose from gallery”.</string>
+    <string name="nuevo_err_galeria">The gallery cannot be opened on this phone.</string>
+    <string name="nuevo_err_pantalla_dibujo">The drawing screen cannot be opened.</string>
+    <string name="nuevo_falta_imagen">First take a photo, choose one or draw</string>
+    <string name="nuevo_falta_nombre">Enter a name</string>
+    <string name="nuevo_falta_permiso">Tick the box to confirm you have permission to use the photo</string>
+    <string name="nuevo_nombre_largo">The name is too long (maximum %1$d letters)</string>
+    <string name="nuevo_ya_existe">There is already a pictogram called \"%1$s\" in %2$s</string>
+    <string name="nuevo_guardado">Saved in %1$s</string>
+    <string name="nuevo_err_preparar">The image could not be prepared. Try another one.</string>
+
+    <!-- Drawing -->
+    <string name="dibujo_zona">Drawing area</string>
+    <string name="dibujo_fino">Thin</string>
+    <string name="dibujo_medio">Medium</string>
+    <string name="dibujo_grueso">Thick</string>
+    <string name="dibujo_goma">🧽 Eraser</string>
+    <string name="dibujo_deshacer">↩ Undo</string>
+    <string name="dibujo_borrar">🗑 Clear</string>
+    <string name="dibujo_usar">Use this drawing</string>
+    <string name="grosor_fino">thin</string>
+    <string name="grosor_medio">medium</string>
+    <string name="grosor_grueso">thick</string>
+    <string name="color_negro">black</string>
+    <string name="color_rojo">red</string>
+    <string name="color_naranja">orange</string>
+    <string name="color_amarillo">yellow</string>
+    <string name="color_verde">green</string>
+    <string name="color_azul">blue</string>
+    <string name="color_marron">brown</string>
+    <string name="dibujo_herramienta_goma">Tool: eraser (%1$s)</string>
+    <string name="dibujo_herramienta_pincel">Tool: %1$s brush, %2$s</string>
+    <string name="dibujo_borrar_todo_titulo">Clear all</string>
+    <string name="dibujo_borrar_todo_mensaje">Clear the whole drawing?</string>
+    <string name="dibujo_vacio">Draw something first</string>
+    <string name="dibujo_err_guardar">The drawing could not be saved</string>
+    <string name="dibujo_salir_titulo">Leave without using the drawing</string>
+    <string name="dibujo_salir_mensaje">What you have drawn will be lost.</string>
+    <string name="dibujo_salir_si">Leave</string>
+    <string name="dibujo_seguir">Keep drawing</string>
+
+    <!-- Record the voice of a pictogram -->
+    <string name="grabar_aviso">The recording is saved only on this phone. Record only with the permission of the person speaking (or their parent or guardian if they are a minor).</string>
+    <string name="grabar_permiso">I have permission from the person speaking</string>
+    <string name="grabar_guardar">💾 Save this recording</string>
+    <string name="grabar_borrar">🗑 Delete the saved recording</string>
+    <string name="grabar_escuchar">▶ Listen</string>
+    <string name="grabar_grabar">🎙 Record</string>
+    <string name="grabar_parar">⏹ Stop</string>
+    <string name="grabar_titulo">Voice for “%1$s”</string>
+    <string name="grabar_sin_permiso">You cannot record without microphone permission. You can enable it in the phone settings.</string>
+    <string name="grabar_estado_grabando">Recording… speak now (maximum 10 seconds).</string>
+    <string name="grabar_estado_lista">Recording ready. Listen to it and, if you like it, save it.</string>
+    <string name="grabar_estado_inicio">Press “Record” and say the word clearly, close to the phone.</string>
+    <string name="grabar_hay_guardada">There is already a saved recording for this pictogram.</string>
+    <string name="grabar_no_guardada">No saved recording: the phone’s voice is used.</string>
+    <string name="grabar_err_empezar">Recording could not be started.</string>
+    <string name="grabar_err_corta">The recording is too short. Try again.</string>
+    <string name="grabar_err_reproducir">The recording could not be played.</string>
+    <string name="grabar_falta_permiso">Tick the box to confirm you have permission from the person speaking.</string>
+    <string name="grabar_guardada">Voice saved for “%1$s”</string>
+    <string name="grabar_borrar_titulo">Delete recording</string>
+    <string name="grabar_borrar_mensaje">Delete the recording of “%1$s”? The phone’s voice will be used again.</string>
+    <string name="grabar_borrada">Recording deleted</string>
+
+    <!-- Guided recording -->
+    <string name="guiada_titulo">Record several voices</string>
+    <string name="guiada_explicacion">You will see the pictograms one after another. You only have to say each word clearly, about 10 or 15 cm from the phone and in a quiet place.</string>
+    <string name="guiada_que_grabar">Which pictograms do you want to record?</string>
+    <string name="guiada_solo_sin_voz">Only those that do not have a recording yet</string>
+    <string name="guiada_grupo_todos">All</string>
+    <string name="guiada_vacio">There are no pictograms with those criteria.</string>
+    <string name="guiada_progreso">Pictogram %1$d of %2$d</string>
+    <string name="guiada_estado_grabando">Recording… say “%1$s” now (maximum 10 seconds).</string>
+    <string name="guiada_estado_lista">Recording ready. Listen to it and press “Save and next”.</string>
+    <string name="guiada_estado_tiene">It already has a recording. You can keep it or record another.</string>
+    <string name="guiada_estado_inicio">Press “Record” and say “%1$s”.</string>
+    <string name="guiada_guardar_siguiente">💾 Save and next</string>
+    <string name="guiada_anterior">⏮ Previous</string>
+    <string name="guiada_saltar">⏭ Skip</string>
+    <string name="guiada_fin">⏭ End</string>
+    <string name="guiada_terminar">Finish</string>
+    <string name="guiada_fin_titulo">Recording finished</string>
+    <string name="guiada_fin_0">No recordings have been saved.</string>
+    <string name="guiada_fin_1">1 recording has been saved.</string>
+    <string name="guiada_fin_n">%1$d recordings have been saved.</string>
+
+    <!-- Welcome -->
+    <string name="siguiente">Next</string>
+    <string name="atras">Back</string>
+    <string name="bienvenida_pagina">%1$d of %2$d</string>
+    <string name="bienvenida_pin_repetir">Repeat the PIN</string>
+    <string name="bienvenida_1_titulo">Welcome to TALKI</string>
+    <string name="bienvenida_1_texto">TALKI helps you communicate with pictograms. Tap the pictograms to build a phrase and press “Speak” so the phone says it out loud.</string>
+    <string name="bienvenida_2_titulo">Everything within reach</string>
+    <string name="bienvenida_2_texto">Look for a pictogram by typing its name, press and hold one to mark it as a favorite, and save the phrases you use often in “Phrases”.</string>
+    <string name="bienvenida_3_titulo">Caregiver mode</string>
+    <string name="bienvenida_3_texto">An adult can hide pictograms, add their own with photos or drawings, record their own voice, change the language and adjust accessibility. It is opened with a PIN that only the caregiver knows.</string>
+    <string name="bienvenida_4_titulo">Create your PIN</string>
+    <string name="bienvenida_4_texto">Choose a 4-digit PIN for Caregiver mode and keep it somewhere safe. If you forget it, it can only be recovered by clearing the app’s data.</string>
+    <string name="pin_debil">Choose a PIN that is harder to guess (do not use 0000, 1234...)</string>
+    <string name="pin_no_coincide">The two PINs do not match</string>
+    <string name="pin_incorrecto_uno">Wrong PIN. 1 attempt left.</string>
+    <string name="pin_incorrecto_varios">Wrong PIN. %1$d attempts left.</string>
+    <string name="pin_bloqueado">Too many attempts. Wait %1$d seconds.</string>
+
+    <!-- About and star accessibility -->
+    <string name="favorito_desc">Favorite</string>
+    <string name="acerca_subtitulo">Communicator with pictograms</string>
+    <string name="acerca_version">Version %1$s</string>
+    <string name="acerca_que_es_titulo">What is TALKI?</string>
+    <string name="acerca_que_es_texto">TALKI is an augmentative and alternative communication (AAC) app for Android. It lets you build phrases by tapping pictograms and reads them out loud.</string>
+    <string name="acerca_autores_titulo">Authors</string>
+    <string name="acerca_autores_texto">Final project of the Higher Vocational Training course in Telecommunications.\nMarina Riberas, Maria Cruz López and José Escalona.</string>
+    <string name="acerca_pictogramas_titulo">Pictograms</string>
+    <string name="acerca_pictogramas_texto">The pictograms used are the property of the Government of Aragón and were created by Sergio Palao for ARASAAC (https://arasaac.org), which distributes them under a Creative Commons BY-NC-SA license.</string>
+    <string name="acerca_licencia_titulo">Pictogram license</string>
+    <string name="acerca_licencia_texto">Creative Commons BY-NC-SA: use is allowed for non-commercial purposes, crediting the author and sharing derivative works under the same license.\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/deed.en</string>
+    <string name="acerca_voz_titulo">Voice</string>
+    <string name="acerca_voz_texto">The voice is the one from the phone’s text-to-speech engine, except for words with a voice recorded by the caregiver. The available voices depend on each device.</string>
+    <string name="acerca_logo_titulo">Logo</string>
+    <string name="acerca_logo_texto">Original design by the project team.</string>
+    <string name="acerca_privacidad_titulo">Privacy and data</string>
+    <string name="acerca_privacidad_texto">• TALKI works without an internet connection, has no advertising and does not collect usage statistics. It only asks for permission to use the microphone when the caregiver records a voice.\n\n• Favorites, hidden pictograms, the PIN (stored encrypted), saved phrases, own pictograms with their photos and voice recordings are stored only on this device, in the app’s private storage.\n\n• The photos, names and recordings of own pictograms are chosen by the caregiver. If a person appears in a photo, or their voice is recorded, their permission is needed, or that of their parent or guardian if they are a minor.\n\n• Each own pictogram and each recording can be deleted from Caregiver mode. When the app is uninstalled, or its data is cleared from the phone settings, everything stored is deleted.</string>
+
+    <!-- Verb conjugation -->
+    <string name="conjugar_titulo">Improve grammar when speaking</string>
+    <string name="conjugar_ayuda">Puts the verb in the right form for the subject (“Mom” + “Eat” sounds like “Mom eats”), adds “to” or “by” after go, walk or run, changes the tense with “Tomorrow”, “Later” or “Finished”, and uses question intonation if there is “Who?”, “Where is it?”, “Why?” or the question mark. The pictograms do not change, only what the voice says.</string>
+
+    <!-- Articles and plurals -->
+    <string name="articulos_titulo">Articles</string>
+    <string name="articulos_ninguno">None (as pressed)</string>
+    <string name="articulos_definido">The</string>
+    <string name="articulos_indefinido">A, an</string>
+    <string name="articulos_ayuda">Adds the article to a noun that comes right after a verb: “I” + “Read” + “Book” sounds like “I read the book” (with “The”) or “I read a book” (with “A, an”). With “A lot”, “A little” or “More” before a noun, the plural is added: “A lot” + “Cookies” sounds like “a lot of cookies”.</string>
+
+    <!-- Card and text size -->
+    <string name="acceso_tarjetas_valor">Card size: %1$s</string>
+    <string name="acceso_letra_valor">Text size: %1$s</string>
+    <string name="acceso_tamanos_ayuda">Changes the size of the cards and the text on the category and pictogram screens. With large cards, fewer fit on the screen. This is how a card will look:</string>
+    <string-array name="tam_tarjetas_nombres">
+        <item>very small</item>
+        <item>small</item>
+        <item>normal</item>
+        <item>large</item>
+        <item>very large</item>
+    </string-array>
+    <string-array name="tam_letra_nombres">
+        <item>small</item>
+        <item>normal</item>
+        <item>large</item>
+        <item>very large</item>
+    </string-array>
+
+    <!-- Caregiver mode sections -->
+    <string name="cuidador_seccion_pictogramas">Pictograms</string>
+    <string name="cuidador_seccion_voz">Voice</string>
+    <string name="cuidador_seccion_pantalla">Screen and accessibility</string>
+    <string name="cuidador_seccion_seguridad">Security</string>
+    <string name="cuidador_seccion_info">Information</string>
+    <string name="cuidador_gestionar">📋 Manage pictograms</string>
+    <string name="cuidador_voz_idioma">🔊 Voice, language and grammar</string>
+    <string name="gestion_titulo">Manage pictograms</string>
+
+    <!-- Theme and contrast -->
+    <string name="acceso_tema_titulo">Theme and contrast</string>
+    <string name="acceso_tema_normal">Normal (soft colors)</string>
+    <string name="acceso_tema_claro">High contrast light (black on white)</string>
+    <string name="acceso_tema_oscuro">High contrast dark (yellow on black)</string>
+    <string name="acceso_tema_ayuda">Changes the colors of the whole app so it is easier to see with low vision or in bright light. In the dark theme, each drawing sits on a white square so it can be seen.</string>
+
+    <!-- New categories -->
+    <string name="cat_ropa">Clothes</string>
+    <string name="cat_colegio">School</string>
+    <string name="cat_colores">Colors</string>
+
+    <!-- Profiles -->
+    <string name="cuidador_seccion_perfiles">Profiles</string>
+    <string name="cuidador_perfiles">👤 Profiles (active: %1$s)</string>
+    <string name="modo_cuidador_perfil">⚙ Caregiver mode · %1$s</string>
+    <string name="perfiles_titulo">Profiles</string>
+    <string name="perfiles_ayuda">Each profile has its own favorites, saved phrases, own pictograms, recorded voices and voice, accessibility, size and theme settings. The PIN, the language and the screen-on option are shared. Tap a profile to use it, rename it or delete it.</string>
+    <string name="perfiles_nuevo">➕ Create new profile</string>
+    <string name="perfil_principal">Main profile</string>
+    <string name="perfil_activo_marca">✔ %1$s (active)</string>
+    <string name="perfil_opcion_usar">Use this profile</string>
+    <string name="perfil_opcion_renombrar">Rename</string>
+    <string name="perfil_opcion_borrar">Delete profile</string>
+    <string name="perfil_nombre_hint">Profile name</string>
+    <string name="perfil_crear_titulo">New profile</string>
+    <string name="perfil_renombrar_titulo">Rename</string>
+    <string name="perfil_nombre_repetido">There is already a profile with that name</string>
+    <string name="perfil_maximo">There can be at most %1$d profiles</string>
+    <string name="perfil_creado">Profile “%1$s” created</string>
+    <string name="perfil_cambiado">Now using profile “%1$s”</string>
+    <string name="perfil_borrar_titulo">Delete profile</string>
+    <string name="perfil_borrar_mensaje">Delete the profile “%1$s”? Its favorites, saved phrases, own pictograms and recorded voices will be deleted. This cannot be undone.</string>
+    <string name="perfil_borrado">Profile deleted</string>
+    <string name="perfil_no_borrar_principal">The main profile cannot be deleted</string>
+
+    <!-- Enlarged view -->
+    <string name="acceso_ampliado">Enlarge the pictogram when tapped</string>
+    <string name="acceso_ampliado_ayuda">When you tap a pictogram, it is shown large in the middle of the screen for about two seconds while it is spoken. Further taps keep working.</string>
+
+
+    <!-- Emergency -->
+    <string name="emergencia_boton">🆘 SOS</string>
+    <string name="emergencia_titulo">Emergency</string>
+    <string name="emergencia_decir">📢 Say that I need help</string>
+    <string name="emergencia_llamar_a">📞 Call %1$s</string>
+    <string name="emergencia_llamar_112">📞 Call 112</string>
+    <string name="emergencia_sin_marcador">The phone app cannot be opened on this device</string>
+    <string name="emerg_msg_base">Hello. I use an app to communicate and I need help.</string>
+    <string name="emerg_msg_nombre">My name is %1$s.</string>
+    <string name="emerg_msg_info">%1$s.</string>
+    <string name="emerg_msg_contacto">Please call %1$s at %2$s.</string>
+    <string name="emerg_contacto_sin_nombre">my contact</string>
+    <string name="emerg_tarjeta_aviso">I use an app to communicate. I need help.</string>
+    <string name="emerg_tarjeta_contactos">Contacts</string>
+    <string name="cuidador_emergencia">🆘 Emergency details</string>
+    <string name="datos_emerg_titulo">Emergency details</string>
+    <string name="datos_emerg_ayuda">They are optional and are saved only on this phone, for the current profile. They are used by the emergency button: the voice says them and the screen shows them to whoever helps. To call, the phone app opens with the number typed in and you must confirm the call.</string>
+    <string name="datos_emerg_nombre_hint">Name of the person who uses the app</string>
+    <string name="datos_emerg_info_hint">Important information (allergies, medication, diagnosis...)</string>
+    <string name="datos_emerg_contacto1">Contact 1</string>
+    <string name="datos_emerg_contacto2">Contact 2</string>
+    <string name="datos_emerg_nombre_contacto_hint">Contact name</string>
+    <string name="datos_emerg_telefono_hint">Phone number</string>
+    <string name="datos_emerg_mostrar">Show the emergency button on the main screen</string>
+    <string name="datos_emerg_probar">Try the emergency button</string>
+    <string name="datos_emerg_guardado">Details saved</string>
+    <string name="datos_emerg_telefono_malo">Check the phone number: it must have at least 3 digits</string>
+    <string name="acceso_tema_suave">Soft dark (easy on the eyes)</string>
+    <string name="emergencia_mantener">Press and hold the emergency button to open it</string>
+    <string name="cat_cosas">Things</string>
+    <string name="cat_numeros">Numbers</string>
+    <string name="pers_me_llamo">My name is %1$s</string>
+    <string name="pers_emergencia">In case of emergency, call %1$s, %2$s</string>
+    <string name="pers_no_borrar">These details are changed in Settings → Emergency</string>
+</resources>

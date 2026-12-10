@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <application
+        android:name=".TalkiApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TALKI"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".PictogramasActivity" android:exported="false" />
+        <activity android:name=".CuidadorActivity" android:exported="false" />
+        <activity android:name=".AjustesVozActivity" android:exported="false" />
+        <activity android:name=".NuevoPictogramaActivity" android:exported="false" />
+        <activity android:name=".AcercaDeActivity" android:exported="false" />
+        <activity android:name=".AccesibilidadActivity" android:exported="false" />
+        <activity android:name=".FrasesActivity" android:exported="false" />
+        <activity android:name=".GestionPictogramasActivity" android:exported="false" />
+        <activity
+            android:name=".DibujoActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity android:name=".BienvenidaActivity" android:exported="false" />
+        <activity
+            android:name=".GrabarVozActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name=".GrabacionGuiadaActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilesActivity" android:exported="false" />
+        <activity android:name=".EmergenciaActivity" android:exported="false" />
+        <activity android:name=".DatosEmergenciaActivity" android:exported="false" android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
+        <activity android:name=".CosasActivity" />
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+    </application>
+
+</manifest>

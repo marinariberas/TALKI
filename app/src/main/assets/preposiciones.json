@@ -1,0 +1,56 @@
+{
+  "personas": {
+    "mama": { "es": "mamá", "en": "Mom" },
+    "papa": { "es": "papá", "en": "Dad" },
+    "hombre": { "es": "el hombre", "en": "the man" },
+    "mujer": { "es": "la mujer", "en": "the woman" },
+    "nina": { "es": "la niña", "en": "the girl" },
+    "nino": { "es": "el niño", "en": "the boy" },
+    "abuelo": { "es": "el abuelo", "en": "Grandpa" },
+    "abuela": { "es": "la abuela", "en": "Grandma" },
+    "amigo": { "es": "el amigo", "en": "the friend" },
+    "profesor": { "es": "el profesor", "en": "the teacher" },
+    "hermano": { "es": "el hermano", "en": "the brother" },
+    "bebe": { "es": "el bebé", "en": "the baby" },
+    "medico": { "es": "el médico", "en": "the doctor" },
+    "vejez": { "es": "el mayor", "en": "the older person" },
+    "personas": { "es": "las personas", "en": "the people" }
+  },
+  "prep_persona": {
+    "jugar": { "es": "con", "en": "with" },
+    "bailar": { "es": "con", "en": "with" },
+    "cantar": { "es": "con", "en": "with" },
+    "comer": { "es": "con", "en": "with" },
+    "beber": { "es": "con", "en": "with" },
+    "ir": { "es": "con", "en": "with" },
+    "caminar": { "es": "con", "en": "with" },
+    "correr": { "es": "con", "en": "with" },
+    "dormir": { "es": "con", "en": "with" },
+    "leer": { "es": "con", "en": "with" },
+    "estudiar": { "es": "con", "en": "with" },
+    "pintar": { "es": "con", "en": "with" },
+    "estar": { "es": "con", "en": "with" },
+    "estardepie": { "es": "con", "en": "with" },
+    "estarsentado": { "es": "con", "en": "with" },
+    "abrazar": { "es": "a", "en": "" },
+    "llamar": { "es": "a", "en": "" },
+    "ver": { "es": "a", "en": "" },
+    "mirar": { "es": "a", "en": "at" },
+    "oir": { "es": "a", "en": "" },
+    "coger": { "es": "a", "en": "" },
+    "lavar": { "es": "a", "en": "" },
+    "esperar": { "es": "a", "en": "for" },
+    "dar": { "es": "a", "en": "to" }
+  },
+  "verbos_lugar": [
+    "dormir", "comer", "beber", "jugar", "leer", "estudiar", "escribir", "bailar",
+    "cantar", "pintar", "esperar", "lavar", "vestir", "cepillodedientes",
+    "cortarelpan", "comerconlamano", "doblarropa", "tender", "planchado"
+  ],
+  "instrumentos": ["lapiz", "rotuladores", "pinturasdecolores", "tijeras", "celo"],
+  "prep_instrumento": {
+    "pintar": { "es": "con", "en": "with" },
+    "escribir": { "es": "con", "en": "with" }
+  },
+  "posesion_categorias": ["Objetos", "Ropa", "Colegio"]
+}

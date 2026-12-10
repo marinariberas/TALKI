@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Alto contraste claro: negro sobre blanco -->
+    <style name="TalkiAltoContrasteClaro" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#000000</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="colorSecondary">#000000</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorOnSurfaceVariant">#000000</item>
+        <item name="colorOutline">#000000</item>
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:textColorSecondary">#000000</item>
+        <item name="android:textColorHint">#444444</item>
+    </style>
+
+    <!-- Alto contraste oscuro: amarillo sobre negro -->
+    <style name="TalkiAltoContrasteOscuro" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FFD400</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorPrimaryContainer">#FFD400</item>
+        <item name="colorOnPrimaryContainer">#000000</item>
+        <item name="colorSecondary">#FFD400</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:colorBackground">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="colorSurface">#000000</item>
+        <item name="colorOnSurface">#FFD400</item>
+        <item name="colorOnSurfaceVariant">#FFD400</item>
+        <item name="colorOutline">#FFD400</item>
+        <item name="android:textColorPrimary">#FFD400</item>
+        <item name="android:textColorSecondary">#FFD400</item>
+        <item name="android:textColorHint">#B39500</item>
+    </style>
+
+    <!-- Oscuro suave: gris azulado y verde suave, sin contraste extremo -->
+    <style name="TalkiOscuroSuave" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#8FD19E</item>
+        <item name="colorOnPrimary">#0F2A17</item>
+        <item name="colorPrimaryContainer">#2F5B3C</item>
+        <item name="colorOnPrimaryContainer">#D2F0D9</item>
+        <item name="colorSecondary">#A8C7B0</item>
+        <item name="colorOnSecondary">#12261A</item>
+        <item name="android:colorBackground">#1B1C20</item>
+        <item name="android:windowBackground">#1B1C20</item>
+        <item name="colorSurface">#1B1C20</item>
+        <item name="colorSurfaceVariant">#2B2E35</item>
+        <item name="colorOnSurface">#E3E3E6</item>
+        <item name="colorOnSurfaceVariant">#C4C6CC</item>
+        <item name="colorOutline">#8E9099</item>
+        <item name="android:textColorPrimary">#E3E3E6</item>
+        <item name="android:textColorSecondary">#C4C6CC</item>
+        <item name="android:textColorHint">#8E9099</item>
+    </style>
+
+</resources>

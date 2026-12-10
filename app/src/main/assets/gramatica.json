@@ -1,0 +1,392 @@
+{
+  "sujetos": {
+    "yo": 0, "tu": 1, "nosotros": 3,
+    "mama": 2, "papa": 2, "hombre": 2, "mujer": 2, "nina": 2, "nino": 2,
+    "abuelo": 2, "abuela": 2, "amigo": 2, "profesor": 2, "hermano": 2,
+    "bebe": 2, "medico": 2, "vejez": 2,
+    "personas": 5
+  },
+  "movimiento": ["ir", "caminar", "correr"],
+  "ubicacion": ["estar", "estardepie", "estarsentado"],
+  "tras_ubicacion": {
+    "casa": { "es": "en casa", "en": "at home" },
+    "cama": { "es": "en la cama", "en": "in bed" },
+    "cine": { "es": "en el cine", "en": "at the cinema" },
+    "colegio": { "es": "en el colegio", "en": "at school" },
+    "hospital": { "es": "en el hospital", "en": "at the hospital" },
+    "restaurante": { "es": "en el restaurante", "en": "at the restaurant" },
+    "supermercado": { "es": "en el supermercado", "en": "at the supermarket" },
+    "parque": { "es": "en el parque", "en": "at the park" },
+    "playa": { "es": "en la playa", "en": "at the beach" },
+    "calle": { "es": "en la calle", "en": "outside" },
+    "montana": { "es": "en la montaña", "en": "in the mountains" },
+    "cocina": { "es": "en la cocina", "en": "in the kitchen" },
+    "dormitorio": { "es": "en el dormitorio", "en": "in the bedroom" },
+    "piscina": { "es": "en la piscina", "en": "at the swimming pool" },
+    "bano": { "es": "en el baño", "en": "in the bathroom" },
+    "autobus": { "es": "en autobús", "en": "on the bus" },
+    "bicicleta": { "es": "en bicicleta", "en": "on a bicycle" },
+    "monovolumen": { "es": "en coche", "en": "in the car" },
+    "tren": { "es": "en tren", "en": "on the train" },
+    "avion": { "es": "en avión", "en": "on the plane" },
+    "barco": { "es": "en barco", "en": "on the boat" },
+    "moto": { "es": "en moto", "en": "on the motorbike" }
+  },
+  "tras_movimiento": {
+    "casa": { "es": "a casa", "en": "home" },
+    "cama": { "es": "a la cama", "en": "to bed" },
+    "cine": { "es": "al cine", "en": "to the cinema" },
+    "colegio": { "es": "al colegio", "en": "to school" },
+    "hospital": { "es": "al hospital", "en": "to the hospital" },
+    "restaurante": { "es": "al restaurante", "en": "to the restaurant" },
+    "supermercado": { "es": "al supermercado", "en": "to the supermarket" },
+    "parque": { "es": "al parque", "en": "to the park" },
+    "playa": { "es": "a la playa", "en": "to the beach" },
+    "calle": { "es": "a la calle", "en": "outside" },
+    "montana": { "es": "a la montaña", "en": "to the mountains" },
+    "cocina": { "es": "a la cocina", "en": "to the kitchen" },
+    "dormitorio": { "es": "al dormitorio", "en": "to the bedroom" },
+    "piscina": { "es": "a la piscina", "en": "to the swimming pool" },
+    "bano": { "es": "al baño", "en": "to the bathroom" },
+    "autobus": { "es": "en autobús", "en": "by bus" },
+    "bicicleta": { "es": "en bicicleta", "en": "by bicycle" },
+    "monovolumen": { "es": "en coche", "en": "by car" },
+    "tren": { "es": "en tren", "en": "by train" },
+    "avion": { "es": "en avión", "en": "by plane" },
+    "barco": { "es": "en barco", "en": "by boat" },
+    "moto": { "es": "en moto", "en": "by motorbike" }
+  },
+  "tiempos": {
+    "preguntas": {
+      "claves": ["quien", "queeseso", "dondeesta", "porque", "interrogacion"],
+      "nombres": ["cuando", "como", "cual", "cuanto", "cuantos", "cuantas", "que", "donde", "quien", "why", "who", "what", "where", "when", "how", "which"]
+    },
+    "pasado": {
+      "claves": ["terminar"],
+      "nombres": ["ayer", "antes", "anoche", "yesterday", "before"]
+    },
+    "futuro": {
+      "claves": ["luego"],
+      "nombres": ["manana", "despues", "tomorrow", "later", "after"]
+    },
+    "presente": {
+      "claves": ["ahora"],
+      "nombres": ["hoy", "now", "today"]
+    }
+  },
+  "verbos": {
+    "hambre": {
+      "es": ["tengo hambre", "tienes hambre", "tiene hambre", "tenemos hambre", "tenéis hambre", "tienen hambre"],
+      "es_pas": ["tuve hambre", "tuviste hambre", "tuvo hambre", "tuvimos hambre", "tuvisteis hambre", "tuvieron hambre"],
+      "inf": "tener",
+      "compl": " hambre",
+      "en": ["am hungry", "are hungry", "is hungry", "are hungry", "are hungry", "are hungry"],
+      "en_pas": ["was hungry", "were hungry", "was hungry", "were hungry", "were hungry", "were hungry"]
+    },
+    "sed": {
+      "es": ["tengo sed", "tienes sed", "tiene sed", "tenemos sed", "tenéis sed", "tienen sed"],
+      "es_pas": ["tuve sed", "tuviste sed", "tuvo sed", "tuvimos sed", "tuvisteis sed", "tuvieron sed"],
+      "inf": "tener",
+      "compl": " sed",
+      "en": ["am thirsty", "are thirsty", "is thirsty", "are thirsty", "are thirsty", "are thirsty"],
+      "en_pas": ["was thirsty", "were thirsty", "was thirsty", "were thirsty", "were thirsty", "were thirsty"]
+    },
+    "cortarelpan": {
+      "es": ["corto el pan", "cortas el pan", "corta el pan", "cortamos el pan", "cortáis el pan", "cortan el pan"],
+      "es_pas": ["corté el pan", "cortaste el pan", "cortó el pan", "cortamos el pan", "cortasteis el pan", "cortaron el pan"],
+      "inf": "cortar",
+      "compl": " el pan",
+      "en": ["cut the bread", "cut the bread", "cuts the bread", "cut the bread", "cut the bread", "cut the bread"],
+      "en_pas": "cut the bread"
+    },
+    "comerconlamano": {
+      "es": ["como con la mano", "comes con la mano", "come con la mano", "comemos con la mano", "coméis con la mano", "comen con la mano"],
+      "es_pas": ["comí con la mano", "comiste con la mano", "comió con la mano", "comimos con la mano", "comisteis con la mano", "comieron con la mano"],
+      "inf": "comer",
+      "compl": " con la mano",
+      "en": ["eat with the hand", "eat with the hand", "eats with the hand", "eat with the hand", "eat with the hand", "eat with the hand"],
+      "en_pas": "ate with the hand"
+    },
+    "estar": {
+      "es": ["estoy", "estás", "está", "estamos", "estáis", "están"],
+      "es_pas": ["estuve", "estuviste", "estuvo", "estuvimos", "estuvisteis", "estuvieron"],
+      "inf": "estar",
+      "en": ["am", "are", "is", "are", "are", "are"],
+      "en_pas": ["was", "were", "was", "were", "were", "were"]
+    },
+    "doblarropa": {
+      "es": ["doblo la ropa", "doblas la ropa", "dobla la ropa", "doblamos la ropa", "dobláis la ropa", "doblan la ropa"],
+      "es_pas": ["doblé la ropa", "doblaste la ropa", "dobló la ropa", "doblamos la ropa", "doblasteis la ropa", "doblaron la ropa"],
+      "inf": "doblar",
+      "compl": " la ropa",
+      "en": ["fold the clothes", "fold the clothes", "folds the clothes", "fold the clothes", "fold the clothes", "fold the clothes"],
+      "en_pas": "folded the clothes"
+    },
+    "tender": {
+      "es": ["tiendo la ropa", "tiendes la ropa", "tiende la ropa", "tendemos la ropa", "tendéis la ropa", "tienden la ropa"],
+      "es_pas": ["tendí la ropa", "tendiste la ropa", "tendió la ropa", "tendimos la ropa", "tendisteis la ropa", "tendieron la ropa"],
+      "inf": "tender",
+      "compl": " la ropa",
+      "en": ["hang the laundry", "hang the laundry", "hangs the laundry", "hang the laundry", "hang the laundry", "hang the laundry"],
+      "en_pas": "hung the laundry"
+    },
+    "planchado": {
+      "es": ["plancho", "planchas", "plancha", "planchamos", "plancháis", "planchan"],
+      "es_pas": ["planché", "planchaste", "planchó", "planchamos", "planchasteis", "plancharon"],
+      "inf": "planchar",
+      "en": ["iron", "iron", "irons", "iron", "iron", "iron"],
+      "en_pas": "ironed"
+    },
+    "manchar": {
+      "es": ["mancho", "manchas", "mancha", "manchamos", "manchéis", "manchan"],
+      "es_pas": ["manché", "manchaste", "manchó", "manchamos", "manchasteis", "mancharon"],
+      "inf": "manchar",
+      "en": ["stain", "stain", "stains", "stain", "stain", "stain"],
+      "en_pas": "stained"
+    },
+    "comer": {
+      "es": ["como", "comes", "come", "comemos", "coméis", "comen"],
+      "es_pas": ["comí", "comiste", "comió", "comimos", "comisteis", "comieron"],
+      "inf": "comer",
+      "en": ["eat", "eat", "eats", "eat", "eat", "eat"],
+      "en_pas": "ate"
+    },
+    "beber": {
+      "es": ["bebo", "bebes", "bebe", "bebemos", "bebéis", "beben"],
+      "es_pas": ["bebí", "bebiste", "bebió", "bebimos", "bebisteis", "bebieron"],
+      "inf": "beber",
+      "en": ["drink", "drink", "drinks", "drink", "drink", "drink"],
+      "en_pas": "drank"
+    },
+    "jugar": {
+      "es": ["juego", "juegas", "juega", "jugamos", "jugáis", "juegan"],
+      "es_pas": ["jugué", "jugaste", "jugó", "jugamos", "jugasteis", "jugaron"],
+      "inf": "jugar",
+      "en": ["play", "play", "plays", "play", "play", "play"],
+      "en_pas": "played"
+    },
+    "vestir": {
+      "es": ["me visto", "te vistes", "se viste", "nos vestimos", "os vestís", "se visten"],
+      "es_pas": ["me vestí", "te vestiste", "se vistió", "nos vestimos", "os vestisteis", "se vistieron"],
+      "inf": "vestir",
+      "refl": true,
+      "en": ["get dressed", "get dressed", "gets dressed", "get dressed", "get dressed", "get dressed"],
+      "en_pas": "got dressed"
+    },
+    "dormir": {
+      "es": ["duermo", "duermes", "duerme", "dormimos", "dormís", "duermen"],
+      "es_pas": ["dormí", "dormiste", "durmió", "dormimos", "dormisteis", "durmieron"],
+      "inf": "dormir",
+      "en": ["sleep", "sleep", "sleeps", "sleep", "sleep", "sleep"],
+      "en_pas": "slept"
+    },
+    "ir": {
+      "es": ["voy", "vas", "va", "vamos", "vais", "van"],
+      "es_pas": ["fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"],
+      "inf": "ir",
+      "en": ["go", "go", "goes", "go", "go", "go"],
+      "en_pas": "went"
+    },
+    "leer": {
+      "es": ["leo", "lees", "lee", "leemos", "leéis", "leen"],
+      "es_pas": ["leí", "leíste", "leyó", "leímos", "leísteis", "leyeron"],
+      "inf": "leer",
+      "en": ["read", "read", "reads", "read", "read", "read"],
+      "en_pas": "read"
+    },
+    "oir": {
+      "es": ["oigo", "oyes", "oye", "oímos", "oís", "oyen"],
+      "es_pas": ["oí", "oíste", "oyó", "oímos", "oísteis", "oyeron"],
+      "inf": "oír",
+      "en": ["hear", "hear", "hears", "hear", "hear", "hear"],
+      "en_pas": "heard"
+    },
+    "pintar": {
+      "es": ["pinto", "pintas", "pinta", "pintamos", "pintáis", "pintan"],
+      "es_pas": ["pinté", "pintaste", "pintó", "pintamos", "pintasteis", "pintaron"],
+      "inf": "pintar",
+      "en": ["paint", "paint", "paints", "paint", "paint", "paint"],
+      "en_pas": "painted"
+    },
+    "gustar": {
+      "en": ["like", "like", "likes", "like", "like", "like"],
+      "en_pas": "liked"
+    },
+    "ser": {
+      "es": ["soy", "eres", "es", "somos", "sois", "son"],
+      "es_pas": ["fui", "fuiste", "fue", "fuimos", "fuisteis", "fueron"],
+      "inf": "ser",
+      "en": ["am", "are", "is", "are", "are", "are"],
+      "en_pas": ["was", "were", "was", "were", "were", "were"]
+    },
+    "estardepie": {
+      "es": ["estoy de pie", "estás de pie", "está de pie", "estamos de pie", "estáis de pie", "están de pie"],
+      "es_pas": ["estuve de pie", "estuviste de pie", "estuvo de pie", "estuvimos de pie", "estuvisteis de pie", "estuvieron de pie"],
+      "inf": "estar",
+      "compl": " de pie",
+      "en": ["stand", "stand", "stands", "stand", "stand", "stand"],
+      "en_pas": "stood"
+    },
+    "estarsentado": {
+      "es": ["estoy sentado", "estás sentado", "está sentado", "estamos sentados", "estáis sentados", "están sentados"],
+      "es_pas": ["estuve sentado", "estuviste sentado", "estuvo sentado", "estuvimos sentados", "estuvisteis sentados", "estuvieron sentados"],
+      "es_fut": ["voy a estar sentado", "vas a estar sentado", "va a estar sentado", "vamos a estar sentados", "vais a estar sentados", "van a estar sentados"],
+      "inf": "estar",
+      "compl": " sentado",
+      "en": ["sit", "sit", "sits", "sit", "sit", "sit"],
+      "en_pas": "sat"
+    },
+    "ver": {
+      "es": ["veo", "ves", "ve", "vemos", "veis", "ven"],
+      "es_pas": ["vi", "viste", "vio", "vimos", "visteis", "vieron"],
+      "inf": "ver",
+      "en": ["see", "see", "sees", "see", "see", "see"],
+      "en_pas": "saw"
+    },
+    "mirar": {
+      "es": ["miro", "miras", "mira", "miramos", "miráis", "miran"],
+      "es_pas": ["miré", "miraste", "miró", "miramos", "mirasteis", "miraron"],
+      "inf": "mirar",
+      "en": ["look", "look", "looks", "look", "look", "look"],
+      "en_pas": "looked"
+    },
+    "dar": {
+      "es": ["doy", "das", "da", "damos", "dais", "dan"],
+      "es_pas": ["di", "diste", "dio", "dimos", "disteis", "dieron"],
+      "inf": "dar",
+      "en": ["give", "give", "gives", "give", "give", "give"],
+      "en_pas": "gave"
+    },
+    "coger": {
+      "es": ["cojo", "coges", "coge", "cogemos", "cogéis", "cogen"],
+      "es_pas": ["cogí", "cogiste", "cogió", "cogimos", "cogisteis", "cogieron"],
+      "inf": "coger",
+      "en": ["take", "take", "takes", "take", "take", "take"],
+      "en_pas": "took"
+    },
+    "correr": {
+      "es": ["corro", "corres", "corre", "corremos", "corréis", "corren"],
+      "es_pas": ["corrí", "corriste", "corrió", "corrimos", "corristeis", "corrieron"],
+      "inf": "correr",
+      "en": ["run", "run", "runs", "run", "run", "run"],
+      "en_pas": "ran"
+    },
+    "caminar": {
+      "es": ["camino", "caminas", "camina", "caminamos", "camináis", "caminan"],
+      "es_pas": ["caminé", "caminaste", "caminó", "caminamos", "caminasteis", "caminaron"],
+      "inf": "caminar",
+      "en": ["walk", "walk", "walks", "walk", "walk", "walk"],
+      "en_pas": "walked"
+    },
+    "bailar": {
+      "es": ["bailo", "bailas", "baila", "bailamos", "bailáis", "bailan"],
+      "es_pas": ["bailé", "bailaste", "bailó", "bailamos", "bailasteis", "bailaron"],
+      "inf": "bailar",
+      "en": ["dance", "dance", "dances", "dance", "dance", "dance"],
+      "en_pas": "danced"
+    },
+    "cantar": {
+      "es": ["canto", "cantas", "canta", "cantamos", "cantáis", "cantan"],
+      "es_pas": ["canté", "cantaste", "cantó", "cantamos", "cantasteis", "cantaron"],
+      "inf": "cantar",
+      "en": ["sing", "sing", "sings", "sing", "sing", "sing"],
+      "en_pas": "sang"
+    },
+    "estudiar": {
+      "es": ["estudio", "estudias", "estudia", "estudiamos", "estudiáis", "estudian"],
+      "es_pas": ["estudié", "estudiaste", "estudió", "estudiamos", "estudiasteis", "estudiaron"],
+      "inf": "estudiar",
+      "en": ["study", "study", "studies", "study", "study", "study"],
+      "en_pas": "studied"
+    },
+    "escribir": {
+      "es": ["escribo", "escribes", "escribe", "escribimos", "escribís", "escriben"],
+      "es_pas": ["escribí", "escribiste", "escribió", "escribimos", "escribisteis", "escribieron"],
+      "inf": "escribir",
+      "en": ["write", "write", "writes", "write", "write", "write"],
+      "en_pas": "wrote"
+    },
+    "llamar": {
+      "es": ["llamo", "llamas", "llama", "llamamos", "llamáis", "llaman"],
+      "es_pas": ["llamé", "llamaste", "llamó", "llamamos", "llamasteis", "llamaron"],
+      "inf": "llamar",
+      "en": ["call", "call", "calls", "call", "call", "call"],
+      "en_pas": "called"
+    },
+    "abrazar": {
+      "es": ["abrazo", "abrazas", "abraza", "abrazamos", "abrazáis", "abrazan"],
+      "es_pas": ["abracé", "abrazaste", "abrazó", "abrazamos", "abrazasteis", "abrazaron"],
+      "inf": "abrazar",
+      "en": ["hug", "hug", "hugs", "hug", "hug", "hug"],
+      "en_pas": "hugged"
+    },
+    "subir": {
+      "es": ["subo", "subes", "sube", "subimos", "subís", "suben"],
+      "es_pas": ["subí", "subiste", "subió", "subimos", "subisteis", "subieron"],
+      "inf": "subir",
+      "en": ["go up", "go up", "goes up", "go up", "go up", "go up"],
+      "en_pas": "went up"
+    },
+    "bajar": {
+      "es": ["bajo", "bajas", "baja", "bajamos", "bajáis", "bajan"],
+      "es_pas": ["bajé", "bajaste", "bajó", "bajamos", "bajasteis", "bajaron"],
+      "inf": "bajar",
+      "en": ["go down", "go down", "goes down", "go down", "go down", "go down"],
+      "en_pas": "went down"
+    },
+    "lavar": {
+      "es": ["lavo", "lavas", "lava", "lavamos", "laváis", "lavan"],
+      "es_pas": ["lavé", "lavaste", "lavó", "lavamos", "lavasteis", "lavaron"],
+      "inf": "lavar",
+      "en": ["wash", "wash", "washes", "wash", "wash", "wash"],
+      "en_pas": "washed"
+    },
+    "cepillodedientes": {
+      "es": ["me cepillo los dientes", "te cepillas los dientes", "se cepilla los dientes", "nos cepillamos los dientes", "os cepilláis los dientes", "se cepillan los dientes"],
+      "es_pas": ["me cepillé los dientes", "te cepillaste los dientes", "se cepilló los dientes", "nos cepillamos los dientes", "os cepillasteis los dientes", "se cepillaron los dientes"],
+      "inf": "cepillar",
+      "refl": true,
+      "compl": " los dientes",
+      "en": ["brush my teeth", "brush your teeth", "brushes their teeth", "brush our teeth", "brush your teeth", "brush their teeth"],
+      "en_pas": ["brushed my teeth", "brushed your teeth", "brushed their teeth", "brushed our teeth", "brushed your teeth", "brushed their teeth"]
+    },
+    "abrirlapuerta": {
+      "es": ["abro la puerta", "abres la puerta", "abre la puerta", "abrimos la puerta", "abrís la puerta", "abren la puerta"],
+      "es_pas": ["abrí la puerta", "abriste la puerta", "abrió la puerta", "abrimos la puerta", "abristeis la puerta", "abrieron la puerta"],
+      "inf": "abrir",
+      "compl": " la puerta",
+      "en": ["open the door", "open the door", "opens the door", "open the door", "open the door", "open the door"],
+      "en_pas": "opened the door"
+    },
+    "cerrarlapuerta": {
+      "es": ["cierro la puerta", "cierras la puerta", "cierra la puerta", "cerramos la puerta", "cerráis la puerta", "cierran la puerta"],
+      "es_pas": ["cerré la puerta", "cerraste la puerta", "cerró la puerta", "cerramos la puerta", "cerrasteis la puerta", "cerraron la puerta"],
+      "inf": "cerrar",
+      "compl": " la puerta",
+      "en": ["close the door", "close the door", "closes the door", "close the door", "close the door", "close the door"],
+      "en_pas": "closed the door"
+    },
+    "querer": {
+      "es": ["quiero", "quieres", "quiere", "queremos", "queréis", "quieren"],
+      "es_pas": ["quise", "quisiste", "quiso", "quisimos", "quisisteis", "quisieron"],
+      "inf": "querer",
+      "en": ["want", "want", "wants", "want", "want", "want"],
+      "en_pas": "wanted"
+    },
+    "noquerer": {
+      "es": ["no quiero", "no quieres", "no quiere", "no queremos", "no queréis", "no quieren"],
+      "es_pas": ["no quise", "no quisiste", "no quiso", "no quisimos", "no quisisteis", "no quisieron"],
+      "es_fut": ["no voy a querer", "no vas a querer", "no va a querer", "no vamos a querer", "no vais a querer", "no van a querer"],
+      "en": ["do not want", "do not want", "does not want", "do not want", "do not want", "do not want"],
+      "en_pas": "did not want",
+      "en_fut": "will not want"
+    },
+    "esperar": {
+      "es": ["espero", "esperas", "espera", "esperamos", "esperáis", "esperan"],
+      "es_pas": ["esperé", "esperaste", "esperó", "esperamos", "esperasteis", "esperaron"],
+      "inf": "esperar",
+      "en": ["wait", "wait", "waits", "wait", "wait", "wait"],
+      "en_pas": "waited"
+    }
+  }
+}

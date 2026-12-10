@@ -1,0 +1,370 @@
+<resources>
+    <string name="app_name">TALKI</string>
+
+    <!-- Nombres de las categorías -->
+    <string name="cat_favoritos">Favoritos</string>
+    <string name="cat_frases">Frases</string>
+    <string name="cat_personas">Personas</string>
+    <string name="cat_acciones">Acciones</string>
+    <string name="cat_comunicacion">Comunicación</string>
+    <string name="cat_palabras">Palabras</string>
+    <string name="cat_alimentos">Alimentos</string>
+    <string name="cat_emociones">Emociones</string>
+    <string name="cat_salud">Salud</string>
+    <string name="cat_saludos">Saludos</string>
+    <string name="cat_lugares">Lugares</string>
+    <string name="cat_transporte">Transporte</string>
+    <string name="cat_objetos">Objetos</string>
+    <string name="cat_otros">Otros</string>
+
+    <!-- Comunes -->
+    <string name="volver">← Volver</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="entrar">Entrar</string>
+    <string name="borrar">Borrar</string>
+    <string name="hablar">Hablar</string>
+    <string name="guardar">Guardar</string>
+    <string name="empezar">Empezar</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="err_sin_espacio">No se ha podido guardar. Comprueba que el móvil tiene espacio libre.</string>
+
+    <!-- Pantalla principal -->
+    <string name="buscar_hint">🔍 Buscar pictograma...</string>
+    <string name="buscar_hint_corto">🔍 Buscar...</string>
+    <string name="sin_resultados">No hay pictogramas con ese nombre</string>
+    <string name="modo_cuidador">⚙ Modo cuidador</string>
+    <string name="pin_titulo">Modo cuidador</string>
+    <string name="pin_mensaje">Introduce el PIN</string>
+    <string name="pin_hint">PIN</string>
+
+    <!-- Barra de frase y voz -->
+    <string name="frase_ayuda">Toca los pictogramas...</string>
+    <string name="voz_preparando">La voz se está preparando. Inténtalo de nuevo en un momento.</string>
+    <string name="voz_no_idioma">Este móvil no tiene voz para este idioma. Se instala en Ajustes → Sistema → Idiomas → Síntesis de voz.</string>
+    <string name="voz_error">No se ha podido reproducir la voz.</string>
+    <string name="grabacion_error">No se ha podido reproducir una grabación de voz.</string>
+
+    <!-- Pantalla de pictogramas -->
+    <string name="sin_favoritos">Aún no tienes favoritos.\nMantén pulsado un pictograma para añadirlo ★</string>
+    <string name="favorito_anadido">★ %1$s añadido a favoritos</string>
+    <string name="favorito_quitado">%1$s quitado de favoritos</string>
+
+    <!-- Frases guardadas -->
+    <string name="guardar_frase">➕ Guardar frase</string>
+    <string name="sin_frases">Aún no hay frases guardadas.\nConstruye una frase con los pictogramas, entra aquí y pulsa «Guardar frase».</string>
+    <string name="frase_primero">Primero construye una frase con los pictogramas</string>
+    <string name="frase_guardada">Frase guardada</string>
+    <string name="frase_repetida">Esa frase ya está guardada</string>
+    <string name="frase_llena">Ya hay %1$d frases. Borra alguna para guardar otra</string>
+    <string name="frase_error">No se ha podido guardar la frase</string>
+    <string name="frase_borrar_titulo">Borrar frase</string>
+    <string name="frase_borrar_mensaje">¿Borrar \"%1$s\"?</string>
+    <string name="frase_borrada">Frase borrada</string>
+
+    <!-- Modo cuidador -->
+    <string name="cuidador_nuevo_pictograma">➕ Añadir pictograma propio</string>
+    <string name="cuidador_grabar_seguidas">🎙 Grabar voces seguidas</string>
+    <string name="cuidador_mostrar_todos">Mostrar todos</string>
+    <string name="cuidador_ajustes_voz">🔊 Ajustes de voz</string>
+    <string name="cuidador_accesibilidad">♿ Accesibilidad</string>
+    <string name="cuidador_cambiar_pin">Cambiar PIN</string>
+    <string name="cuidador_acerca_de">ℹ Acerca de y créditos</string>
+    <string name="cuidador_guia">📖 Ver la guía de bienvenida</string>
+    <string name="cuidador_pantalla_encendida">Mantener la pantalla encendida mientras se usa la app</string>
+    <string name="cuidador_ayuda_lista">Pictogramas: desmarca para ocultar · 🎤 graba su voz · mantén pulsado uno propio para borrarlo.</string>
+    <string name="cuidador_todos_visibles">Todos los pictogramas visibles</string>
+    <string name="cuidador_borrar_titulo">Borrar pictograma</string>
+    <string name="cuidador_borrar_mensaje">¿Borrar \"%1$s\"? Se eliminarán también su foto y su voz grabada.</string>
+    <string name="cuidador_borrado">Pictograma borrado</string>
+    <string name="pin_cambiar_titulo">Cambiar PIN</string>
+    <string name="pin_nuevo_hint">Nuevo PIN (4 números)</string>
+    <string name="pin_cambiado">PIN cambiado</string>
+    <string name="pin_4_numeros">El PIN debe tener 4 números</string>
+    <string name="mostrar">Mostrar</string>
+    <string name="categoria_propio">%1$s · propio</string>
+    <string name="voz_cambiar_desc">Cambiar la voz grabada de %1$s</string>
+    <string name="voz_grabar_desc">Grabar voz de %1$s</string>
+
+    <!-- Ajustes de voz -->
+    <string name="idioma_titulo" translatable="false">Idioma / Language</string>
+    <string name="nombre_espanol" translatable="false">Español</string>
+    <string name="nombre_ingles" translatable="false">English</string>
+    <string name="velocidad_titulo">Velocidad</string>
+    <string name="velocidad_valor">Velocidad: ×%1$s</string>
+    <string name="tono_titulo">Tono</string>
+    <string name="tono_valor">Tono: ×%1$s</string>
+    <string name="voz_predeterminada">Voz: predeterminada</string>
+    <string name="voz_actual">Voz: %1$s</string>
+    <string name="voz_elegir">Elegir voz</string>
+    <string name="voz_probar">▶ Probar voz</string>
+    <string name="voz_restablecer">Restablecer valores</string>
+    <string name="voz_restablecida">Voz restablecida</string>
+    <string name="voz_ayuda">Las voces disponibles dependen del móvil. Se pueden instalar más en Ajustes → Sistema → Idiomas → Síntesis de voz.</string>
+    <string name="voz_etiqueta">Voz %1$d (%2$s)</string>
+    <string name="voz_sin_otras">No hay otras voces para este idioma en este móvil</string>
+    <string name="voz_no_lista">La voz aún no está lista</string>
+    <string name="voz_frase_prueba">Hola, así suena mi voz</string>
+
+    <!-- Accesibilidad -->
+    <string name="acceso_pausa_titulo">Pausa entre pulsaciones</string>
+    <string name="acceso_pausa_desactivada">Pausa entre pulsaciones: desactivada</string>
+    <string name="acceso_pausa_valor">Pausa entre pulsaciones: %1$s s</string>
+    <string name="acceso_pausa_ayuda">Si se toca otra vez antes de que pase este tiempo, esa pulsación se ignora. Ayuda a quien tiene temblor o toca dos veces sin querer. Con 0 está desactivada.</string>
+    <string name="acceso_vibrar">Vibrar al pulsar un pictograma</string>
+    <string name="acceso_vibrar_ayuda">La vibración depende de que el móvil tenga activada la vibración al tocar (Ajustes → Sonido y vibración).</string>
+    <string name="acceso_probar_titulo">Probar</string>
+    <string name="acceso_probar_boton">Toca aquí para probar</string>
+    <string name="acceso_contador">Pulsaciones aceptadas: %1$d</string>
+
+    <!-- Añadir pictograma propio -->
+    <string name="nuevo_vista_previa">Vista previa de la imagen</string>
+    <string name="nuevo_hacer_foto">📷 Hacer foto</string>
+    <string name="nuevo_elegir_galeria">🖼 Elegir de la galería</string>
+    <string name="nuevo_dibujar">✏ Dibujar</string>
+    <string name="nuevo_nombre_hint">Nombre (lo que dirá la voz)</string>
+    <string name="nuevo_categoria">Categoría</string>
+    <string name="nuevo_aviso_foto">La foto se guarda solo en este móvil. Si en ella sale una persona, necesitas su permiso (o el de su madre, padre o tutor si es menor de edad).</string>
+    <string name="nuevo_autorizo">Tengo permiso para usar esta foto</string>
+    <string name="nuevo_guardar">Guardar pictograma</string>
+    <string name="nuevo_err_abrir_foto">No se ha podido abrir la foto. Prueba con otra.</string>
+    <string name="nuevo_err_abrir_dibujo">No se ha podido abrir el dibujo</string>
+    <string name="nuevo_err_camara">No se puede abrir la cámara en este móvil. Usa «Elegir de la galería».</string>
+    <string name="nuevo_err_galeria">No se puede abrir la galería en este móvil.</string>
+    <string name="nuevo_err_pantalla_dibujo">No se puede abrir la pantalla de dibujo.</string>
+    <string name="nuevo_falta_imagen">Primero haz una foto, elige una o dibuja</string>
+    <string name="nuevo_falta_nombre">Escribe un nombre</string>
+    <string name="nuevo_falta_permiso">Marca la casilla para confirmar que tienes permiso para usar la foto</string>
+    <string name="nuevo_nombre_largo">El nombre es demasiado largo (máximo %1$d letras)</string>
+    <string name="nuevo_ya_existe">Ya hay un pictograma llamado \"%1$s\" en %2$s</string>
+    <string name="nuevo_guardado">Guardado en %1$s</string>
+    <string name="nuevo_err_preparar">No se ha podido preparar la imagen. Prueba con otra.</string>
+
+    <!-- Dibujo -->
+    <string name="dibujo_zona">Zona de dibujo</string>
+    <string name="dibujo_fino">Fino</string>
+    <string name="dibujo_medio">Medio</string>
+    <string name="dibujo_grueso">Grueso</string>
+    <string name="dibujo_goma">🧽 Goma</string>
+    <string name="dibujo_deshacer">↩ Deshacer</string>
+    <string name="dibujo_borrar">🗑 Borrar</string>
+    <string name="dibujo_usar">Usar este dibujo</string>
+    <string name="grosor_fino">fino</string>
+    <string name="grosor_medio">medio</string>
+    <string name="grosor_grueso">grueso</string>
+    <string name="color_negro">negro</string>
+    <string name="color_rojo">rojo</string>
+    <string name="color_naranja">naranja</string>
+    <string name="color_amarillo">amarillo</string>
+    <string name="color_verde">verde</string>
+    <string name="color_azul">azul</string>
+    <string name="color_marron">marrón</string>
+    <string name="dibujo_herramienta_goma">Herramienta: goma (%1$s)</string>
+    <string name="dibujo_herramienta_pincel">Herramienta: pincel %1$s, color %2$s</string>
+    <string name="dibujo_borrar_todo_titulo">Borrar todo</string>
+    <string name="dibujo_borrar_todo_mensaje">¿Borrar todo el dibujo?</string>
+    <string name="dibujo_vacio">Dibuja algo primero</string>
+    <string name="dibujo_err_guardar">No se ha podido guardar el dibujo</string>
+    <string name="dibujo_salir_titulo">Salir sin usar el dibujo</string>
+    <string name="dibujo_salir_mensaje">Se perderá lo que has dibujado.</string>
+    <string name="dibujo_salir_si">Salir</string>
+    <string name="dibujo_seguir">Seguir dibujando</string>
+
+    <!-- Grabar la voz de un pictograma -->
+    <string name="grabar_aviso">La grabación se guarda solo en este móvil. Graba únicamente con el permiso de la persona que habla (o de su madre, padre o tutor si es menor de edad).</string>
+    <string name="grabar_permiso">Tengo permiso de la persona que habla</string>
+    <string name="grabar_guardar">💾 Guardar esta grabación</string>
+    <string name="grabar_borrar">🗑 Borrar la grabación guardada</string>
+    <string name="grabar_escuchar">▶ Escuchar</string>
+    <string name="grabar_grabar">🎙 Grabar</string>
+    <string name="grabar_parar">⏹ Parar</string>
+    <string name="grabar_titulo">Voz para «%1$s»</string>
+    <string name="grabar_sin_permiso">Sin permiso de micrófono no se puede grabar. Puedes activarlo en los ajustes del móvil.</string>
+    <string name="grabar_estado_grabando">Grabando… habla ahora (máximo 10 segundos).</string>
+    <string name="grabar_estado_lista">Grabación lista. Escúchala y, si te gusta, guárdala.</string>
+    <string name="grabar_estado_inicio">Pulsa «Grabar» y di la palabra con claridad, cerca del móvil.</string>
+    <string name="grabar_hay_guardada">Ya hay una grabación guardada para este pictograma.</string>
+    <string name="grabar_no_guardada">Sin grabación guardada: se usa la voz del móvil.</string>
+    <string name="grabar_err_empezar">No se ha podido empezar a grabar.</string>
+    <string name="grabar_err_corta">La grabación es demasiado corta. Inténtalo de nuevo.</string>
+    <string name="grabar_err_reproducir">No se ha podido reproducir la grabación.</string>
+    <string name="grabar_falta_permiso">Marca la casilla para confirmar que tienes permiso de la persona que habla.</string>
+    <string name="grabar_guardada">Voz guardada para «%1$s»</string>
+    <string name="grabar_borrar_titulo">Borrar grabación</string>
+    <string name="grabar_borrar_mensaje">¿Borrar la grabación de «%1$s»? Volverá a sonar la voz del móvil.</string>
+    <string name="grabar_borrada">Grabación borrada</string>
+
+    <!-- Grabación guiada -->
+    <string name="guiada_titulo">Grabar voces seguidas</string>
+    <string name="guiada_explicacion">Verás los pictogramas uno tras otro. Solo tienes que decir cada palabra con claridad, a unos 10 o 15 cm del móvil y en un sitio tranquilo.</string>
+    <string name="guiada_que_grabar">¿Qué pictogramas quieres grabar?</string>
+    <string name="guiada_solo_sin_voz">Solo los que todavía no tienen grabación</string>
+    <string name="guiada_grupo_todos">Todos</string>
+    <string name="guiada_vacio">No hay pictogramas con esos criterios.</string>
+    <string name="guiada_progreso">Pictograma %1$d de %2$d</string>
+    <string name="guiada_estado_grabando">Grabando… di «%1$s» ahora (máximo 10 segundos).</string>
+    <string name="guiada_estado_lista">Grabación lista. Escúchala y pulsa «Guardar y siguiente».</string>
+    <string name="guiada_estado_tiene">Ya tiene grabación. Puedes dejarla o grabar otra.</string>
+    <string name="guiada_estado_inicio">Pulsa «Grabar» y di «%1$s».</string>
+    <string name="guiada_guardar_siguiente">💾 Guardar y siguiente</string>
+    <string name="guiada_anterior">⏮ Anterior</string>
+    <string name="guiada_saltar">⏭ Saltar</string>
+    <string name="guiada_fin">⏭ Fin</string>
+    <string name="guiada_terminar">Terminar</string>
+    <string name="guiada_fin_titulo">Grabación terminada</string>
+    <string name="guiada_fin_0">No se ha guardado ninguna grabación.</string>
+    <string name="guiada_fin_1">Se ha guardado 1 grabación.</string>
+    <string name="guiada_fin_n">Se han guardado %1$d grabaciones.</string>
+
+    <!-- Bienvenida -->
+    <string name="siguiente">Siguiente</string>
+    <string name="atras">Atrás</string>
+    <string name="bienvenida_pagina">%1$d de %2$d</string>
+    <string name="bienvenida_pin_repetir">Repite el PIN</string>
+    <string name="bienvenida_1_titulo">Bienvenido a TALKI</string>
+    <string name="bienvenida_1_texto">TALKI te ayuda a comunicarte con pictogramas. Toca los pictogramas para formar una frase y pulsa «Hablar» para que el móvil la diga en voz alta.</string>
+    <string name="bienvenida_2_titulo">Todo al alcance</string>
+    <string name="bienvenida_2_texto">Busca un pictograma escribiendo su nombre, mantén pulsado uno para marcarlo como favorito y guarda en «Frases» las que repites a menudo.</string>
+    <string name="bienvenida_3_titulo">Modo cuidador</string>
+    <string name="bienvenida_3_texto">Un adulto puede ocultar pictogramas, añadir los suyos con fotos o dibujos, grabar su propia voz, cambiar el idioma y ajustar la accesibilidad. Se entra con un PIN que solo conoce el cuidador.</string>
+    <string name="bienvenida_4_titulo">Crea tu PIN</string>
+    <string name="bienvenida_4_texto">Elige un PIN de 4 números para el Modo cuidador y apúntalo en un sitio seguro. Si lo olvidas, solo se puede recuperar borrando los datos de la aplicación.</string>
+    <string name="pin_debil">Elige un PIN menos fácil de adivinar (no uses 0000, 1234...)</string>
+    <string name="pin_no_coincide">Los dos PIN no coinciden</string>
+    <string name="pin_incorrecto_uno">PIN incorrecto. Te queda 1 intento.</string>
+    <string name="pin_incorrecto_varios">PIN incorrecto. Te quedan %1$d intentos.</string>
+    <string name="pin_bloqueado">Demasiados intentos. Espera %1$d segundos.</string>
+
+    <!-- Acerca de y accesibilidad de la estrella -->
+    <string name="favorito_desc">Favorito</string>
+    <string name="acerca_subtitulo">Comunicador con pictogramas</string>
+    <string name="acerca_version">Versión %1$s</string>
+    <string name="acerca_que_es_titulo">¿Qué es TALKI?</string>
+    <string name="acerca_que_es_texto">TALKI es una aplicación de comunicación aumentativa y alternativa para Android. Permite construir frases tocando pictogramas y las lee en voz alta.</string>
+    <string name="acerca_autores_titulo">Autores</string>
+    <string name="acerca_autores_texto">Proyecto de Grado Superior de Telecomunicaciones.\nMarina Riberas, Maria Cruz López y José Escalona.</string>
+    <string name="acerca_pictogramas_titulo">Pictogramas</string>
+    <string name="acerca_pictogramas_texto">Los pictogramas utilizados son propiedad del Gobierno de Aragón y han sido creados por Sergio Palao para ARASAAC (https://arasaac.org), que los distribuye bajo licencia Creative Commons BY-NC-SA.</string>
+    <string name="acerca_licencia_titulo">Licencia de los pictogramas</string>
+    <string name="acerca_licencia_texto">Creative Commons BY-NC-SA: se permite su uso sin fines comerciales, citando la autoría y compartiendo las obras derivadas con la misma licencia.\nhttps://creativecommons.org/licenses/by-nc-sa/4.0/deed.es</string>
+    <string name="acerca_voz_titulo">Voz</string>
+    <string name="acerca_voz_texto">La voz es la del motor de síntesis de voz del móvil, salvo en las palabras con voz grabada por el cuidador. Las voces disponibles dependen de cada dispositivo.</string>
+    <string name="acerca_logo_titulo">Logotipo</string>
+    <string name="acerca_logo_texto">Diseño propio del proyecto.</string>
+    <string name="acerca_privacidad_titulo">Privacidad y datos</string>
+    <string name="acerca_privacidad_texto">• TALKI funciona sin conexión a internet, no tiene publicidad y no recoge estadísticas de uso. Solo pide permiso para usar el micrófono cuando el cuidador graba una voz.\n\n• Los favoritos, los pictogramas ocultos, el PIN (guardado cifrado), las frases guardadas, los pictogramas propios con sus fotos y las grabaciones de voz se guardan únicamente en este dispositivo, en la memoria privada de la aplicación.\n\n• Las fotos, los nombres y las grabaciones de los pictogramas propios los decide el cuidador. Si en una foto aparece una persona, o si se graba su voz, hay que tener su permiso, o el de su madre, padre o tutor si es menor de edad.\n\n• Cada pictograma propio y cada grabación se pueden borrar desde el Modo cuidador. Al desinstalar la aplicación, o al borrar sus datos desde los ajustes del móvil, se elimina todo lo guardado.</string>
+
+    <!-- Conjugación de verbos -->
+    <string name="conjugar_titulo">Mejorar la gramática al hablar</string>
+    <string name="conjugar_ayuda">Conjuga el verbo según el sujeto («Mamá» + «Dormir» suena «Mamá duerme»), añade «a», «al» o «en» tras ir, caminar o correr, cambia el tiempo con «Mañana», «Luego» o «Terminado», y da entonación de pregunta si hay «¿Quién?», «¿Dónde está?», «¿Por qué?» o el signo de interrogación. Los pictogramas no cambian, solo lo que dice la voz.</string>
+
+    <!-- Artículos y plurales -->
+    <string name="articulos_titulo">Artículos</string>
+    <string name="articulos_ninguno">Ninguno (como se pulsa)</string>
+    <string name="articulos_definido">El, la, los, las</string>
+    <string name="articulos_indefinido">Un, una, unos, unas</string>
+    <string name="articulos_ayuda">Añade el artículo a un nombre que va justo después de un verbo: «Yo» + «Leer» + «Libro» suena «Yo leo el libro» (con «El, la») o «Yo leo un libro» (con «Un, una»). Con «Mucho», «Poco» o «Más» delante de un nombre, la frase concuerda y pone el plural: «Mucho» + «Galletas» suena «muchas galletas».</string>
+
+    <!-- Tamaño de las tarjetas y de la letra -->
+    <string name="acceso_tarjetas_valor">Tamaño de las tarjetas: %1$s</string>
+    <string name="acceso_letra_valor">Tamaño de la letra: %1$s</string>
+    <string name="acceso_tamanos_ayuda">Cambia el tamaño de las tarjetas y de la letra en las pantallas de categorías y pictogramas. Con tarjetas grandes caben menos en la pantalla. Así se verá una tarjeta:</string>
+    <string-array name="tam_tarjetas_nombres">
+        <item>muy pequeñas</item>
+        <item>pequeñas</item>
+        <item>normales</item>
+        <item>grandes</item>
+        <item>muy grandes</item>
+    </string-array>
+    <string-array name="tam_letra_nombres">
+        <item>pequeña</item>
+        <item>normal</item>
+        <item>grande</item>
+        <item>muy grande</item>
+    </string-array>
+
+    <!-- Modo cuidador por secciones -->
+    <string name="cuidador_seccion_pictogramas">Pictogramas</string>
+    <string name="cuidador_seccion_voz">Voz</string>
+    <string name="cuidador_seccion_pantalla">Pantalla y accesibilidad</string>
+    <string name="cuidador_seccion_seguridad">Seguridad</string>
+    <string name="cuidador_seccion_info">Información</string>
+    <string name="cuidador_gestionar">📋 Gestionar pictogramas</string>
+    <string name="cuidador_voz_idioma">🔊 Voz, idioma y gramática</string>
+    <string name="gestion_titulo">Gestionar pictogramas</string>
+
+    <!-- Tema y contraste -->
+    <string name="acceso_tema_titulo">Tema y contraste</string>
+    <string name="acceso_tema_normal">Normal (colores suaves)</string>
+    <string name="acceso_tema_claro">Alto contraste claro (negro sobre blanco)</string>
+    <string name="acceso_tema_oscuro">Alto contraste oscuro (amarillo sobre negro)</string>
+    <string name="acceso_tema_ayuda">Cambia los colores de toda la app para verla mejor con poca visión o con mucha luz. En el tema oscuro, cada dibujo va sobre un cuadrado blanco para que se vea.</string>
+
+    <!-- Categorías nuevas -->
+    <string name="cat_ropa">Ropa</string>
+    <string name="cat_colegio">Colegio</string>
+    <string name="cat_colores">Colores</string>
+
+    <!-- Perfiles -->
+    <string name="cuidador_seccion_perfiles">Perfiles</string>
+    <string name="cuidador_perfiles">👤 Perfiles (activo: %1$s)</string>
+    <string name="modo_cuidador_perfil">⚙ Modo cuidador · %1$s</string>
+    <string name="perfiles_titulo">Perfiles</string>
+    <string name="perfiles_ayuda">Cada perfil tiene sus propios favoritos, frases guardadas, pictogramas propios, voces grabadas y ajustes de voz, accesibilidad, tamaños y tema. El PIN, el idioma y la pantalla encendida son comunes. Toca un perfil para usarlo, cambiarle el nombre o borrarlo.</string>
+    <string name="perfiles_nuevo">➕ Crear perfil nuevo</string>
+    <string name="perfil_principal">Perfil principal</string>
+    <string name="perfil_activo_marca">✔ %1$s (activo)</string>
+    <string name="perfil_opcion_usar">Usar este perfil</string>
+    <string name="perfil_opcion_renombrar">Cambiar el nombre</string>
+    <string name="perfil_opcion_borrar">Borrar el perfil</string>
+    <string name="perfil_nombre_hint">Nombre del perfil</string>
+    <string name="perfil_crear_titulo">Perfil nuevo</string>
+    <string name="perfil_renombrar_titulo">Cambiar el nombre</string>
+    <string name="perfil_nombre_repetido">Ya hay un perfil con ese nombre</string>
+    <string name="perfil_maximo">Como máximo puede haber %1$d perfiles</string>
+    <string name="perfil_creado">Perfil «%1$s» creado</string>
+    <string name="perfil_cambiado">Ahora se usa el perfil «%1$s»</string>
+    <string name="perfil_borrar_titulo">Borrar perfil</string>
+    <string name="perfil_borrar_mensaje">¿Borrar el perfil «%1$s»? Se borrarán sus favoritos, frases guardadas, pictogramas propios y voces grabadas. No se puede deshacer.</string>
+    <string name="perfil_borrado">Perfil borrado</string>
+    <string name="perfil_no_borrar_principal">El perfil principal no se puede borrar</string>
+
+    <!-- Vista ampliada -->
+    <string name="acceso_ampliado">Ampliar el pictograma al pulsarlo</string>
+    <string name="acceso_ampliado_ayuda">Al pulsar un pictograma, se ve grande en el centro de la pantalla unos dos segundos mientras se dice. Los toques siguientes siguen funcionando.</string>
+
+
+    <!-- Emergencia -->
+    <string name="emergencia_boton">🆘 SOS</string>
+    <string name="emergencia_titulo">Emergencia</string>
+    <string name="emergencia_decir">📢 Decir que necesito ayuda</string>
+    <string name="emergencia_llamar_a">📞 Llamar a %1$s</string>
+    <string name="emergencia_llamar_112">📞 Llamar al 112</string>
+    <string name="emergencia_sin_marcador">No se puede abrir el teléfono en este móvil</string>
+    <string name="emerg_msg_base">Hola. Uso una aplicación para comunicarme y necesito ayuda.</string>
+    <string name="emerg_msg_nombre">Me llamo %1$s.</string>
+    <string name="emerg_msg_info">%1$s.</string>
+    <string name="emerg_msg_contacto">Por favor, llama a %1$s al %2$s.</string>
+    <string name="emerg_contacto_sin_nombre">mi contacto</string>
+    <string name="emerg_tarjeta_aviso">Uso una aplicación para comunicarme. Necesito ayuda.</string>
+    <string name="emerg_tarjeta_contactos">Contactos</string>
+    <string name="cuidador_emergencia">🆘 Datos de emergencia</string>
+    <string name="datos_emerg_titulo">Datos de emergencia</string>
+    <string name="datos_emerg_ayuda">Son opcionales y se guardan solo en este móvil, para el perfil actual. Sirven para el botón de emergencia: la voz los dice y la pantalla los enseña a quien ayude. Para llamar se abre el teléfono con el número escrito y hay que confirmar la llamada.</string>
+    <string name="datos_emerg_nombre_hint">Nombre de quien usa la aplicación</string>
+    <string name="datos_emerg_info_hint">Información importante (alergias, medicación, diagnóstico...)</string>
+    <string name="datos_emerg_contacto1">Contacto 1</string>
+    <string name="datos_emerg_contacto2">Contacto 2</string>
+    <string name="datos_emerg_nombre_contacto_hint">Nombre del contacto</string>
+    <string name="datos_emerg_telefono_hint">Teléfono</string>
+    <string name="datos_emerg_mostrar">Mostrar el botón de emergencia en la pantalla principal</string>
+    <string name="datos_emerg_probar">Probar el botón de emergencia</string>
+    <string name="datos_emerg_guardado">Datos guardados</string>
+    <string name="datos_emerg_telefono_malo">Revisa el teléfono: debe tener al menos 3 cifras</string>
+    <string name="acceso_tema_suave">Oscuro suave (descansa la vista)</string>
+    <string name="emergencia_mantener">Mantén pulsado el botón de emergencia para abrirlo</string>
+    <string name="cat_cosas">Cosas</string>
+    <string name="cat_numeros">Números</string>
+    <string name="pers_me_llamo">Me llamo %1$s</string>
+    <string name="pers_emergencia">En caso de emergencia, llamar a %1$s, %2$s</string>
+    <string name="pers_no_borrar">Estos datos se cambian en Ajustes → Emergencia</string>
+</resources>

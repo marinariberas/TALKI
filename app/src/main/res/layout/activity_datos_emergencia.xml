@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/btnVolverDatosEmerg"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_margin="8dp"
+        android:text="@string/volver"
+        android:textSize="22sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/datos_emerg_titulo"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="12dp"
+                android:text="@string/datos_emerg_ayuda"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etNombreEmerg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/datos_emerg_nombre_hint"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="30"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/etInfoEmerg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="top"
+                android:hint="@string/datos_emerg_info_hint"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLength="200"
+                android:minLines="3" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/datos_emerg_contacto1"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etC1Nombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/datos_emerg_nombre_contacto_hint"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="30"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/etC1Tel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/datos_emerg_telefono_hint"
+                android:inputType="phone"
+                android:maxLength="20"
+                android:minHeight="48dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/datos_emerg_contacto2"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etC2Nombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/datos_emerg_nombre_contacto_hint"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLength="30"
+                android:minHeight="48dp" />
+
+            <EditText
+                android:id="@+id/etC2Tel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/datos_emerg_telefono_hint"
+                android:inputType="phone"
+                android:maxLength="20"
+                android:minHeight="48dp" />
+
+            <CheckBox
+                android:id="@+id/chkBotonEmerg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/datos_emerg_mostrar" />
+
+            <Button
+                android:id="@+id/btnGuardarEmerg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/guardar" />
+
+            <Button
+                android:id="@+id/btnProbarEmerg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/datos_emerg_probar" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
