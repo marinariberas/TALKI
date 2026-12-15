@@ -1,12 +1,14 @@
 package com.example.talki
 
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.text.InputType
 import android.widget.Button
 import android.widget.CheckBox
 import android.widget.EditText
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 
@@ -14,6 +16,16 @@ import androidx.appcompat.app.AppCompatActivity
 class CuidadorActivity : AppCompatActivity() {
 
     private lateinit var btnPerfiles: Button
+
+    // Selector de Android para elegir dónde guardar la copia de seguridad
+    private val crearCopia = registerForActivityResult(
+        ActivityResultContracts.CreateDocument("application/octet-stream")
+    ) { uri -> if (uri != null) exportarCopia(uri) }
+
+    // Selector de Android para elegir la copia que se quiere restaurar
+    private val abrirCopia = registerForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri -> if (uri != null) preguntarModoCopia(uri) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -64,6 +76,14 @@ class CuidadorActivity : AppCompatActivity() {
             startActivity(Intent(this, DatosEmergenciaActivity::class.java))
         }
 
+        // ----- Copia de seguridad -----
+        findViewById<Button>(R.id.btnExportarCopia).setOnClickListener {
+            crearCopia.launch(CopiaSeguridad.nombreSugerido())
+        }
+        findViewById<Button>(R.id.btnImportarCopia).setOnClickListener {
+            abrirCopia.launch(arrayOf("*/*"))
+        }
+
         // ----- Información -----
         // Repaso de la guía de bienvenida (no cambia nada, solo se vuelve a ver)
         findViewById<Button>(R.id.btnGuia).setOnClickListener {
@@ -82,6 +102,80 @@ class CuidadorActivity : AppCompatActivity() {
         btnPerfiles.text = getString(
             R.string.cuidador_perfiles, Perfiles.perfilActivo(this).nombre
         )
+    }
+
+    // ---------- Copia de seguridad ----------
+
+    private fun exportarCopia(uri: Uri) {
+        Toast.makeText(this, R.string.copia_exportando, Toast.LENGTH_SHORT).show()
+        val contexto = applicationContext
+        Thread {
+            val ok = CopiaSeguridad.exportar(contexto, uri)
+            runOnUiThread {
+                Toast.makeText(
+                    this,
+                    if (ok) R.string.copia_exportada else R.string.copia_error,
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+        }.start()
+    }
+
+    // Pregunta si se añaden los perfiles de la copia o se sustituye todo lo actual
+    private fun preguntarModoCopia(uri: Uri) {
+        val opciones = arrayOf(
+            getString(R.string.copia_anadir),
+            getString(R.string.copia_sustituir)
+        )
+        AlertDialog.Builder(this)
+            .setTitle(R.string.copia_importar_titulo)
+            .setItems(opciones) { _, posicion ->
+                if (posicion == 0) {
+                    importarCopia(uri, CopiaSeguridad.Modo.ANADIR)
+                } else {
+                    confirmarSustituir(uri)
+                }
+            }
+            .setNegativeButton(R.string.cancelar, null)
+            .show()
+    }
+
+    // Sustituir borra lo que hay, así que se pide confirmación
+    private fun confirmarSustituir(uri: Uri) {
+        AlertDialog.Builder(this)
+            .setMessage(R.string.copia_sustituir_aviso)
+            .setPositiveButton(R.string.copia_continuar) { _, _ ->
+                importarCopia(uri, CopiaSeguridad.Modo.SUSTITUIR)
+            }
+            .setNegativeButton(R.string.cancelar, null)
+            .show()
+    }
+
+    private fun importarCopia(uri: Uri, modo: CopiaSeguridad.Modo) {
+        val contexto = applicationContext
+        Thread {
+            val resultado = CopiaSeguridad.importar(contexto, uri, modo)
+            runOnUiThread {
+                if (!resultado.ok) {
+                    Toast.makeText(this, R.string.copia_error, Toast.LENGTH_LONG).show()
+                } else {
+                    val texto = if (resultado.omitidos > 0) {
+                        getString(
+                            R.string.copia_restaurada_omitidos,
+                            resultado.perfiles, resultado.omitidos
+                        )
+                    } else {
+                        getString(R.string.copia_restaurada, resultado.perfiles)
+                    }
+                    Toast.makeText(this, texto, Toast.LENGTH_LONG).show()
+                    // Se vuelve a la pantalla principal para que cargue los datos nuevos
+                    startActivity(
+                        Intent(this, MainActivity::class.java)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+                    )
+                }
+            }
+        }.start()
     }
 
     // Ventana para escribir el PIN nuevo (4 números, y que no sea demasiado fácil)

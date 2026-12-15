@@ -364,4 +364,19 @@
     <string name="pers_me_llamo">My name is %1$s</string>
     <string name="pers_emergencia">In case of emergency, call %1$s, %2$s</string>
     <string name="pers_no_borrar">These details are changed in Settings → Emergency</string>
+    <string name="copia_titulo">Backup</string>
+    <string name="copia_exportar">Save backup</string>
+    <string name="copia_importar">Restore backup</string>
+    <string name="copia_exportando">Saving the backup…</string>
+    <string name="copia_exportada">Backup saved. It contains personal data: keep it somewhere safe.</string>
+    <string name="copia_error">The operation could not be completed</string>
+    <string name="copia_importar_titulo">How do you want to restore it?</string>
+    <string name="copia_anadir">Add as new profiles</string>
+    <string name="copia_sustituir">Replace everything</string>
+    <string name="copia_sustituir_aviso">The profiles, phrases and voices on this phone will be deleted and replaced by those in the backup. This cannot be undone.</string>
+    <string name="copia_continuar">Replace</string>
+    <string name="copia_restaurada">Backup restored (%1$d profiles)</string>
+    <string name="copia_restaurada_omitidos">Backup restored (%1$d profiles). %2$d did not fit: the maximum is 5</string>
+    <string name="copia_sufijo">(copy)</string>
+    <string name="cuidador_seccion_copia">Backup</string>
 </resources>

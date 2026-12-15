@@ -367,4 +367,19 @@
     <string name="pers_me_llamo">Me llamo %1$s</string>
     <string name="pers_emergencia">En caso de emergencia, llamar a %1$s, %2$s</string>
     <string name="pers_no_borrar">Estos datos se cambian en Ajustes → Emergencia</string>
+    <string name="copia_titulo">Copia de seguridad</string>
+    <string name="copia_exportar">Guardar copia de seguridad</string>
+    <string name="copia_importar">Restaurar copia de seguridad</string>
+    <string name="copia_exportando">Guardando la copia…</string>
+    <string name="copia_exportada">Copia guardada. Contiene datos personales: guárdala en un sitio seguro.</string>
+    <string name="copia_error">No se ha podido completar la operación</string>
+    <string name="copia_importar_titulo">¿Cómo quieres restaurarla?</string>
+    <string name="copia_anadir">Añadir como perfiles nuevos</string>
+    <string name="copia_sustituir">Sustituir todo lo actual</string>
+    <string name="copia_sustituir_aviso">Se borrarán los perfiles, frases y voces que hay ahora en este móvil y se pondrán los de la copia. No se puede deshacer.</string>
+    <string name="copia_continuar">Sustituir</string>
+    <string name="copia_restaurada">Copia restaurada (%1$d perfiles)</string>
+    <string name="copia_restaurada_omitidos">Copia restaurada (%1$d perfiles). %2$d no cabían: el máximo es 5</string>
+    <string name="copia_sufijo">(copia)</string>
+    <string name="cuidador_seccion_copia">Copia de seguridad</string>
 </resources>

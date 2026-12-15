@@ -130,6 +130,28 @@
                 android:layout_height="wrap_content"
                 android:text="@string/cuidador_emergencia" />
 
+            <!-- Copia de seguridad -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/cuidador_seccion_copia"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnExportarCopia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/copia_exportar" />
+
+            <Button
+                android:id="@+id/btnImportarCopia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/copia_importar" />
+
             <!-- Información -->
             <TextView
                 android:layout_width="wrap_content"

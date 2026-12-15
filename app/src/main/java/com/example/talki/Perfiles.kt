@@ -132,4 +132,18 @@ object Perfiles {
         if (!carpeta.exists()) carpeta.mkdirs()
         return carpeta
     }
+    // ---------- Para la copia de seguridad (cualquier perfil, no solo el activo) ----------
+
+    fun prefsDe(context: Context, id: Int): SharedPreferences =
+        context.getSharedPreferences(nombrePrefs(id), Context.MODE_PRIVATE)
+
+    fun carpetaDe(context: Context, id: Int): File {
+        if (id == PRINCIPAL) return context.filesDir
+        val carpeta = File(context.filesDir, "perfil_$id")
+        if (!carpeta.exists()) carpeta.mkdirs()
+        return carpeta
+    }
+
+    // Claves del archivo común que no pertenecen al perfil principal
+    val CLAVES_COMUNES = setOf(K_LISTA, K_ACTIVO, K_SIGUIENTE)
 }
