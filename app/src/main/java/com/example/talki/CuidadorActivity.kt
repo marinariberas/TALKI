@@ -40,6 +40,9 @@ class CuidadorActivity : AppCompatActivity() {
         btnPerfiles.setOnClickListener {
             startActivity(Intent(this, PerfilesActivity::class.java))
         }
+        findViewById<Button>(R.id.btnEstadisticas).setOnClickListener {
+            startActivity(Intent(this, EstadisticasActivity::class.java))
+        }
 
         // ----- Pictogramas -----
         findViewById<Button>(R.id.btnGestionar).setOnClickListener {

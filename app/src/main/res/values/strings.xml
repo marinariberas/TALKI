@@ -382,4 +382,18 @@
     <string name="copia_restaurada_omitidos">Copia restaurada (%1$d perfiles). %2$d no cabían: el máximo es 5</string>
     <string name="copia_sufijo">(copia)</string>
     <string name="cuidador_seccion_copia">Copia de seguridad</string>
+    <string name="cuidador_estadisticas">Estadísticas de uso</string>
+    <string name="estadisticas_titulo">Estadísticas de uso</string>
+    <string name="est_perfil">Perfil: %1$s</string>
+    <string name="est_activar">Guardar estadísticas de uso</string>
+    <string name="est_aviso">Solo se cuentan pictogramas y frases. Nunca se guarda el texto de las frases. Los datos se quedan en este móvil y se borran solos a los 90 días.</string>
+    <string name="est_resumen">Frases dichas hoy: %1$d\nFrases en los últimos 7 días: %2$d\nFrases en los últimos 90 días: %3$d\nPictogramas pulsados en 90 días: %4$d</string>
+    <string name="est_ultimos_dias">Frases dichas, últimos 7 días</string>
+    <string name="est_mas_usados">Pictogramas más usados (90 días)</string>
+    <string name="est_veces">×%1$d</string>
+    <string name="est_sin_datos">Todavía no hay datos. Aparecerán cuando se use la aplicación.</string>
+    <string name="est_borrar">Borrar estadísticas</string>
+    <string name="est_borrar_aviso">Se borrarán todas las estadísticas de este perfil. No se puede deshacer.</string>
+    <string name="est_borrar_confirmar">Borrar</string>
+    <string name="est_borrado">Estadísticas borradas</string>
 </resources>

@@ -74,6 +74,7 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
         // Si se toca demasiado pronto tras otra pulsación, se ignora
         if (!AjustesAcceso.aceptarToque(activity)) return
 
+        Estadisticas.registrarPictograma(activity, pictograma.imagen)
         AjustesAcceso.vibrar(activity, activity.window.decorView)
         // Si la opción está activada, el pictograma se ve ampliado un momento
         Ampliado.mostrar(activity, pictograma)
@@ -100,6 +101,7 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
     // Dice la frase de la barra, con los verbos conjugados y la entonación de pregunta
     private fun decirFraseEntera() {
         if (Frase.items.isEmpty()) return
+        Estadisticas.registrarFrase(activity)
         val items = Frase.items.toList()
         val formas = Preguntas.limpiar(activity, items, Gramatica.formas(activity, items))
         decirItems(items, formas)

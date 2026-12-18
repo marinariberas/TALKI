@@ -40,6 +40,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textAllCaps="false" />
+            <Button
+                android:id="@+id/btnEstadisticas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cuidador_estadisticas" />
 
             <!-- Pictogramas -->
             <TextView

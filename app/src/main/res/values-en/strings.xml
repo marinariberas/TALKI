@@ -379,4 +379,18 @@
     <string name="copia_restaurada_omitidos">Backup restored (%1$d profiles). %2$d did not fit: the maximum is 5</string>
     <string name="copia_sufijo">(copy)</string>
     <string name="cuidador_seccion_copia">Backup</string>
+    <string name="cuidador_estadisticas">Usage statistics</string>
+    <string name="estadisticas_titulo">Usage statistics</string>
+    <string name="est_perfil">Profile: %1$s</string>
+    <string name="est_activar">Save usage statistics</string>
+    <string name="est_aviso">Only pictograms and phrases are counted. The text of phrases is never saved. Data stays on this phone and is deleted automatically after 90 days.</string>
+    <string name="est_resumen">Phrases said today: %1$d\nPhrases in the last 7 days: %2$d\nPhrases in the last 90 days: %3$d\nPictograms tapped in 90 days: %4$d</string>
+    <string name="est_ultimos_dias">Phrases said, last 7 days</string>
+    <string name="est_mas_usados">Most used pictograms (90 days)</string>
+    <string name="est_veces">×%1$d</string>
+    <string name="est_sin_datos">No data yet. It will appear once the app is used.</string>
+    <string name="est_borrar">Delete statistics</string>
+    <string name="est_borrar_aviso">All statistics for this profile will be deleted. This cannot be undone.</string>
+    <string name="est_borrar_confirmar">Delete</string>
+    <string name="est_borrado">Statistics deleted</string>
 </resources>

@@ -53,6 +53,9 @@
         <activity android:name=".EmergenciaActivity" android:exported="false" />
         <activity android:name=".DatosEmergenciaActivity" android:exported="false" android:windowSoftInputMode="adjustResize|stateAlwaysHidden" />
         <activity android:name=".CosasActivity" />
+        <activity
+            android:name=".EstadisticasActivity"
+            android:exported="false" />
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
             android:enabled="false"
