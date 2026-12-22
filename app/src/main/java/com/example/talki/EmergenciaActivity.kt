@@ -89,9 +89,23 @@ class EmergenciaActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
     }
 
-    // Abre el teléfono con el número escrito, sin llamar: hay que confirmar allí
+    // Abre el teléfono con el número escrito, sin llamar: hay que confirmar allí.
+    // Si la app está bloqueada (fijar pantalla), Android no deja abrir otras apps,
+    // así que en una emergencia se quita el bloqueo antes de abrir el teléfono.
     private fun marcar(telefono: String) {
         val numero = Emergencia.numeroParaMarcar(telefono)
+
+        if (Bloqueo.activo(this)) {
+            Bloqueo.quitar(this)
+            Toast.makeText(this, R.string.emergencia_bloqueo_quitado, Toast.LENGTH_LONG).show()
+            // Se espera un momento a que Android termine de quitar el bloqueo
+            window.decorView.postDelayed({ abrirMarcador(numero) }, 500)
+        } else {
+            abrirMarcador(numero)
+        }
+    }
+
+    private fun abrirMarcador(numero: String) {
         try {
             startActivity(Intent(Intent.ACTION_DIAL, Uri.fromParts("tel", numero, null)))
         } catch (e: ActivityNotFoundException) {

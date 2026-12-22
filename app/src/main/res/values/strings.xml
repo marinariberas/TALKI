@@ -396,4 +396,20 @@
     <string name="est_borrar_aviso">Se borrarán todas las estadísticas de este perfil. No se puede deshacer.</string>
     <string name="est_borrar_confirmar">Borrar</string>
     <string name="est_borrado">Estadísticas borradas</string>
+    <!-- Compartir la frase -->
+    <string name="cuidador_compartir">Permitir compartir frases (botón Compartir)</string>
+    <string name="compartir_boton">Compartir</string>
+    <string name="compartir_titulo">Compartir frase con…</string>
+    <string name="compartir_sin_app">No hay ninguna aplicación para compartir en este móvil</string>
+    <string name="compartir_bloqueado">Quita el bloqueo desde el Modo cuidador para poder compartir</string>
+
+    <!-- Bloqueo de la app -->
+    <string name="bloqueo_activar">🔒 Bloquear la app (fijar pantalla)</string>
+    <string name="bloqueo_quitar">🔓 Quitar el bloqueo</string>
+    <string name="bloqueo_titulo">Bloquear la app</string>
+    <string name="bloqueo_aviso">Mientras esté bloqueada no se pueden abrir otras apps, así que no se pueden compartir frases. Si se pulsa llamar en la pantalla de emergencia, el bloqueo se quita para poder llamar.</string>
+    <string name="bloqueo_continuar">Bloquear</string>
+    <string name="bloqueo_error">No se ha podido cambiar el bloqueo en este móvil</string>
+    <string name="bloqueo_quitado">Bloqueo quitado</string>
+    <string name="emergencia_bloqueo_quitado">Se ha quitado el bloqueo de la app para poder llamar</string>
 </resources>

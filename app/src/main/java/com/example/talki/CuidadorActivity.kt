@@ -16,6 +16,7 @@ import androidx.appcompat.app.AppCompatActivity
 class CuidadorActivity : AppCompatActivity() {
 
     private lateinit var btnPerfiles: Button
+    private lateinit var btnBloqueo: Button
 
     // Selector de Android para elegir dónde guardar la copia de seguridad
     private val crearCopia = registerForActivityResult(
@@ -79,6 +80,19 @@ class CuidadorActivity : AppCompatActivity() {
             startActivity(Intent(this, DatosEmergenciaActivity::class.java))
         }
 
+        // Casilla para permitir el botón Compartir en la barra de frase
+        val chkCompartir = findViewById<CheckBox>(R.id.chkCompartir)
+        chkCompartir.isChecked = Compartir.activo(this)
+        chkCompartir.setOnCheckedChangeListener { _, marcado ->
+            Compartir.guardarActivo(this, marcado)
+        }
+
+        // Bloquear o desbloquear la app (fijar pantalla)
+        btnBloqueo = findViewById(R.id.btnBloqueo)
+        btnBloqueo.setOnClickListener {
+            if (Bloqueo.activo(this)) quitarBloqueo() else preguntarBloqueo()
+        }
+
         // ----- Copia de seguridad -----
         findViewById<Button>(R.id.btnExportarCopia).setOnClickListener {
             crearCopia.launch(CopiaSeguridad.nombreSugerido())
@@ -99,12 +113,48 @@ class CuidadorActivity : AppCompatActivity() {
         }
     }
 
-    // Al volver de la pantalla de perfiles, el botón dice cuál es el perfil activo
+    // Al volver de otra pantalla: el botón de perfiles dice cuál está activo y el
+    // botón de bloqueo dice si hay que bloquear o desbloquear
     override fun onResume() {
         super.onResume()
         btnPerfiles.text = getString(
             R.string.cuidador_perfiles, Perfiles.perfilActivo(this).nombre
         )
+        actualizarBotonBloqueo()
+    }
+
+    // ---------- Bloqueo de la app ----------
+
+    private fun actualizarBotonBloqueo() {
+        btnBloqueo.setText(
+            if (Bloqueo.activo(this)) R.string.bloqueo_quitar else R.string.bloqueo_activar
+        )
+    }
+
+    // Explica qué va a pasar antes de bloquear
+    private fun preguntarBloqueo() {
+        AlertDialog.Builder(this)
+            .setTitle(R.string.bloqueo_titulo)
+            .setMessage(R.string.bloqueo_aviso)
+            .setPositiveButton(R.string.bloqueo_continuar) { _, _ ->
+                if (Bloqueo.activar(this)) {
+                    // Se vuelve a la pantalla principal, ya con la app fijada
+                    finish()
+                } else {
+                    Toast.makeText(this, R.string.bloqueo_error, Toast.LENGTH_LONG).show()
+                }
+            }
+            .setNegativeButton(R.string.cancelar, null)
+            .show()
+    }
+
+    private fun quitarBloqueo() {
+        if (Bloqueo.quitar(this)) {
+            Toast.makeText(this, R.string.bloqueo_quitado, Toast.LENGTH_SHORT).show()
+        } else {
+            Toast.makeText(this, R.string.bloqueo_error, Toast.LENGTH_LONG).show()
+        }
+        actualizarBotonBloqueo()
     }
 
     // ---------- Copia de seguridad ----------

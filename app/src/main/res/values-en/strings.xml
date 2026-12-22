@@ -393,4 +393,20 @@
     <string name="est_borrar_aviso">All statistics for this profile will be deleted. This cannot be undone.</string>
     <string name="est_borrar_confirmar">Delete</string>
     <string name="est_borrado">Statistics deleted</string>
+    <!-- Share the phrase -->
+    <string name="cuidador_compartir">Allow sharing phrases (Share button)</string>
+    <string name="compartir_boton">Share</string>
+    <string name="compartir_titulo">Share phrase with…</string>
+    <string name="compartir_sin_app">There is no app to share with on this phone</string>
+    <string name="compartir_bloqueado">Remove the lock from Caregiver mode to be able to share</string>
+
+    <!-- App lock -->
+    <string name="bloqueo_activar">🔒 Lock the app (pin screen)</string>
+    <string name="bloqueo_quitar">🔓 Remove the lock</string>
+    <string name="bloqueo_titulo">Lock the app</string>
+    <string name="bloqueo_aviso">While it is locked, other apps cannot be opened, so phrases cannot be shared. If you press call on the emergency screen, the lock is removed so that the call can be made.</string>
+    <string name="bloqueo_continuar">Lock</string>
+    <string name="bloqueo_error">The lock could not be changed on this phone</string>
+    <string name="bloqueo_quitado">Lock removed</string>
+    <string name="emergencia_bloqueo_quitado">The app lock was removed so that the call can be made</string>
 </resources>

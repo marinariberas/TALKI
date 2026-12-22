@@ -50,6 +50,9 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
     private val rvFrase: RecyclerView = activity.findViewById(R.id.rvFrase)
     private val adaptador = FraseAdapter()
 
+    // Botón de compartir: solo se ve si el cuidador lo ha activado
+    private val btnCompartir: Button? = activity.findViewById(R.id.btnCompartir)
+
     init {
         rvFrase.layoutManager =
             LinearLayoutManager(activity, LinearLayoutManager.HORIZONTAL, false)
@@ -66,6 +69,7 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
                 actualizar()
             }
         }
+        btnCompartir?.setOnClickListener { compartirFrase() }
         actualizar()
     }
 
@@ -107,6 +111,23 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
         decirItems(items, formas)
     }
 
+    // Envía la frase como texto (con los verbos conjugados, igual que suena).
+    // No cuenta en las estadísticas y solo manda el texto, nunca fotos ni grabaciones.
+    private fun compartirFrase() {
+        if (!AjustesAcceso.aceptarToque(activity)) return
+        if (Frase.items.isEmpty()) {
+            Toast.makeText(activity, R.string.frase_primero, Toast.LENGTH_SHORT).show()
+            return
+        }
+        val items = Frase.items.toList()
+        val formas = Preguntas.limpiar(activity, items, Gramatica.formas(activity, items))
+        var texto = formas.filter { it.isNotBlank() }.joinToString(" ")
+        if (Preguntas.esPregunta(activity, items)) {
+            texto = texto.trimEnd(' ', '.', ',', '?') + "?"
+        }
+        Compartir.enviar(activity, texto)
+    }
+
     // Redibuja la frase: fila de pictogramas, o el texto de ayuda si está vacía
     fun actualizar() {
         adaptador.refrescar()
@@ -114,6 +135,9 @@ class BarraFrase(private val activity: AppCompatActivity) : TextToSpeech.OnInitL
         txtFrase.visibility = if (vacia) View.VISIBLE else View.GONE
         rvFrase.visibility = if (vacia) View.GONE else View.VISIBLE
         if (!vacia) rvFrase.scrollToPosition(Frase.items.size - 1)
+
+        // El botón de compartir solo se ve si el cuidador lo ha permitido
+        btnCompartir?.visibility = if (Compartir.activo(activity)) View.VISIBLE else View.GONE
     }
 
     // Muestra un aviso, como máximo uno cada 5 segundos, para no agobiar

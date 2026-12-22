@@ -134,6 +134,18 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="@string/cuidador_emergencia" />
+            <CheckBox
+                android:id="@+id/chkCompartir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="@string/cuidador_compartir" />
+
+            <Button
+                android:id="@+id/btnBloqueo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/bloqueo_activar" />
 
             <!-- Copia de seguridad -->
             <TextView
